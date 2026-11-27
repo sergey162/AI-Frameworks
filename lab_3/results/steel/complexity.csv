@@ -1,0 +1,9 @@
+task,model,depth,leaves,nodes,train_score
+classification,sklearn_baseline,33,2861,5721,1.0
+regression,sklearn_baseline,18,242,483,123.80389011871927
+classification,sklearn_improved,21,527,1053,0.8043710021321961
+regression,sklearn_improved,12,206,411,83.33301091830945
+classification,custom_baseline,33,2859,5717,1.0
+regression,custom_baseline,18,242,483,123.80389011871925
+classification,custom_improved,21,526,1051,0.8043710021321961
+regression,custom_improved,12,206,411,83.33301091830947

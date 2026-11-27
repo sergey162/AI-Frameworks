@@ -9,21 +9,27 @@ from sklearn.linear_model import LinearRegression, LogisticRegression, Ridge
 from sklearn.model_selection import GroupKFold, StratifiedKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, PolynomialFeatures, StandardScaler
-from lab_1.src.experiment import (CATEGORICAL, DATASETS, SEED, TaskFeatures,
-                                  evaluate, load_dataset, sha256)
+from lab_1.src.experiment import (CATEGORICAL, DATASETS, LOAN_ENGINEERED, SEED,
+                                  STEEL_COMPOSITION, STEEL_PROCESS_PATTERNS, TaskFeatures,
+                                  evaluate, load_dataset, sha256, steel_groups)
 
 
 def load_tasks(root):
-    """Читаем сохранённые разбиения №1, проверяя SHA, полноту и группы."""
+    """Восстанавливаем общие разбиения №1 и проверяем группы составов."""
     lab = root / "lab_1"
-    protocol = json.loads((lab / "results" / "protocol.json").read_text())
+    results = lab / "results" / "steel"
+    protocol = json.loads((results / "protocol.json").read_text())
     tasks = {}
     for task, spec in DATASETS.items():
         raw = load_dataset(lab, task)
         data = raw.drop_duplicates()
-        path = lab / "results" / f"split_{task}.csv"
         reference = protocol["datasets"][task]
-        if sha256(path) != reference["split_sha"]:
+        identity = (reference["protocol_id"], reference["target"], reference["dataset_sha"])
+        if identity != (spec["protocol_id"], spec["target"], spec["sha256"]):
+            raise ValueError(f"Изменился протокол {task}")
+        path = results / reference["split_file"]
+        split_sha = sha256(path)
+        if split_sha != reference["split_sha"]:
             raise ValueError(f"Изменилось разбиение {task}")
         split = pd.read_csv(path)
         assert not split.row_id.duplicated().any()
@@ -31,10 +37,11 @@ def load_tasks(root):
         assert set(split.split) == {"train", "test"}
         train = split.loc[split.split == "train", "row_id"].to_numpy()
         test = split.loc[split.split == "test", "row_id"].to_numpy()
+        assert (len(train), len(test)) == (reference["n_train"], reference["n_test"])
         X, y = data.drop(columns=spec["excluded"]), data[spec["target"]]
         assert list(X.columns) == reference["features"]
         if task == "regression":
-            groups = pd.Series(pd.factorize(pd.MultiIndex.from_frame(X.drop(columns="age")))[0], index=X.index)
+            groups = steel_groups(X)
         else:
             groups = pd.Series(X.index, index=X.index)
         np.testing.assert_array_equal(groups.loc[split.row_id], split.group_id)
@@ -47,7 +54,7 @@ def load_tasks(root):
             assert set(groups.loc[train].iloc[a]).isdisjoint(groups.loc[train].iloc[b])
         tasks[task] = dict(X_train=X.loc[train], X_test=X.loc[test],
                            y_train=y.loc[train], y_test=y.loc[test], cv=folds,
-                           split=split, spec=spec, split_sha=sha256(path),
+                           split=split, spec=spec, split_sha=split_sha,
                            duplicates_removed=len(raw) - len(data))
     return tasks
 
@@ -60,14 +67,22 @@ def sklearn_model(task, **params):
 
 
 def make_pipeline(X, task, mode="scaled", estimator=None):
-    if mode not in ("scaled", "log", "engineered", "polynomial"):
+    steel = task == "regression"
+    supported_modes = ("scaled", "processing", "polynomial") if steel else (
+        "scaled", "log", "engineered", "polynomial",
+    )
+    if mode not in supported_modes:
         raise ValueError(f"Неизвестное представление {mode}")
-    categorical = [column for column in CATEGORICAL if column in X]
-    numeric = [column for column in X if column not in categorical]
-    feature_mode = "engineered" if mode == "polynomial" else mode
-    if feature_mode == "engineered":
-        numeric += (["employment_age_ratio", "credit_history_age_ratio"] if task == "classification"
-                    else ["binder", "water_binder_ratio", "aggregate_binder_ratio"])
+    if steel:
+        categorical = []
+        numeric = STEEL_COMPOSITION
+        feature_mode = "processing" if mode == "polynomial" else mode
+    else:
+        categorical = [column for column in CATEGORICAL if column in X]
+        numeric = [column for column in X if column not in categorical]
+        feature_mode = "engineered" if mode == "polynomial" else mode
+        if feature_mode == "engineered":
+            numeric += LOAN_ENGINEERED
     steps = [("impute", SimpleImputer(strategy="median")), ("scale", StandardScaler())]
     if mode == "polynomial":
         steps += [("polynomial", PolynomialFeatures(degree=2, include_bias=False)),
@@ -78,6 +93,8 @@ def make_pipeline(X, task, mode="scaled", estimator=None):
             ("impute", SimpleImputer(strategy="most_frequent")),
             ("onehot", OneHotEncoder(drop="first", handle_unknown="ignore", sparse_output=False)),
         ]), categorical))
+    if steel and feature_mode == "processing":
+        transforms.append(("processing", "passthrough", list(STEEL_PROCESS_PATTERNS)))
     return Pipeline([
         ("features", TaskFeatures(task, feature_mode)),
         ("preprocess", ColumnTransformer(transforms, sparse_threshold=0)),

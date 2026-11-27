@@ -1,6 +1,6 @@
 # Источники и описание данных
 
-Для классификации и регрессии используются **разные наборы**, проверенные по таблице группы. Результат проверки уникальности приведён в [uniqueness_check.json](uniqueness_check.json).
+В актуальных работах №1–5 использую Loan Approval Classification Data и A database of mechanical properties of steels. [Проверка уникальности наборов](uniqueness_check.json).
 
 ## Классификация: Loan Approval Classification Data
 
@@ -33,33 +33,17 @@
 
 Для классификации используется 12 входных столбцов; `loan_amnt` входит в состав признаков.
 
-## Регрессия: Concrete Compressive Strength
+## Регрессия №1–5 — A database of mechanical properties of steels
 
-**Yeh, I. (1998). Concrete Compressive Strength [Dataset]. UCI Machine Learning Repository.**
-[Страница UCI №165](https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength), [DOI: 10.24432/C5PK67](https://doi.org/10.24432/C5PK67).
+Birbilis, N., Ghorbani, M., Zhao, S. (2025). *A database of mechanical properties of steels*. Версия 1, лицензия CC BY 4.0. [Mendeley Data](https://doi.org/10.17632/jmwb9ddd43.1).
 
-- Файл `raw/Concrete_Data.xls`: 1030 измерений, восемь входных признаков и одна цель.
-- Получен из [официального архива UCI](https://archive.ics.uci.edu/static/public/165/concrete+compressive+strength.zip); исходный XLS сохранён без изменений.
-- SHA256 XLS: `710076c66b9ca3f8050e7942f3dcbdbe04013534daeb0077ffd3079a52d8e0c4`.
-- Лицензия UCI: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
-- При чтении изменяются только имена столбцов; значения и исходные номера строк сохраняются.
-
-| Короткое имя | Исходная величина | Единицы |
-|---|---|---|
-| `cement` | Цемент | кг/м³ |
-| `slag` | Доменный шлак | кг/м³ |
-| `fly_ash` | Зола-унос | кг/м³ |
-| `water` | Вода | кг/м³ |
-| `superplasticizer` | Суперпластификатор | кг/м³ |
-| `coarse_aggregate` | Крупный заполнитель | кг/м³ |
-| `fine_aggregate` | Мелкий заполнитель | кг/м³ |
-| `age` | Возраст образца | дни |
-| `strength` | Цель: прочность при сжатии | МПа |
-
-У исходного набора нет пропусков. В исследовании удаляются 25 точных дубликатов полных строк, остаётся 1005 наблюдений. Измерения одной рецептуры (одинаковые семь компонентов, независимо от возраста) объединяются в группу. Разделение GroupShuffleSplit и GroupKFold исключает пересечение групп. Это предотвращает узнавание смеси, уже встречавшейся в другом возрасте; целью остаётся прогноз прочности для новых рецептур.
+- `raw/steel_properties.xlsx` содержит 3 234 записи. Исходный XLSX сохранён без изменений. SHA256 `eaa89971150cff2bd97d8a1fe20b21e908731fcf755b37155608b1200235b484`.
+- Цель `yield_strength` — предел текучести в МПа. Числовые признаки — массовые доли Al, Cu, Mn, N, Ni, Ti, S, Fe, Zr, P, Si, V, Mo, Co, C, Nb, B и Cr.
+- В вариантах с обработкой из `Processing condition` извлекаю шесть бинарных признаков операций. Предел прочности, пластичность и опубликованные кластеры обработки в признаках отсутствуют.
+- После удаления 1 291 повтора по названию, составу, описанию обработки и цели остаётся 1 943 записи. GroupShuffleSplit и GroupKFold группируют записи по 18 массовым долям, округлённым до шести знаков. В train 1 596 строк и 276 составов, в test 347 строк и 70 составов. [Протокол №1](../results/steel/protocol.json).
 
 ## Уникальность и воспроизводимость
 
-Выбор проверен по [таблице группы](https://docs.google.com/spreadsheets/d/1szg1vYr3MLq8eqCejGbvVOdF7t87slb3h2x8qv2e-So/edit?gid=0) 10 ноября 2026 года. Loan Approval Classification Data и Concrete Compressive Strength не совпадают с датасетами других участников.
+28 ноября 2026 года сверены названия и ссылки в обоих столбцах датасетов на семи вкладках. Для Loan Approval и набора по стали дублей не обнаружено. [Общая таблица](https://docs.google.com/spreadsheets/d/1szg1vYr3MLq8eqCejGbvVOdF7t87slb3h2x8qv2e-So/edit?gid=0).
 
-Оба исходных файла включены в репозиторий. Скрипт `download_data.py` проверяет SHA256 и при необходимости восстанавливает данные из фиксированной копии Kaggle и официального архива UCI. Цели, признаки и разбиения зафиксированы в `results/protocol.json`.
+Оба исходных файла включены в репозиторий. Скрипт `download_data.py` проверяет SHA256 и при необходимости восстанавливает файлы. Общие разбиения зафиксированы в [протоколе первой работы](../results/steel/protocol.json).

@@ -1,8 +1,13 @@
 """Проверки математического поведения собственной реализации, включая вырожденные случаи."""
+from pathlib import Path
+
 import numpy as np
 import pytest
 from sklearn.exceptions import NotFittedError
 from sklearn.neighbors import KNeighborsClassifier, KNeighborsRegressor
+from src.experiment import (DATASETS, STEEL_COMPOSITION, STEEL_PROCESS,
+                            STEEL_PROCESS_PATTERNS, load_dataset,
+                            make_pipeline, steel_groups)
 from src.knn import KNNClassifier, KNNRegressor
 
 
@@ -61,3 +66,22 @@ def test_classifier_validation():
     # Непрерывная цель относится к регрессии и не должна приниматься классификатором.
     with pytest.raises(ValueError):
         KNNClassifier(n_neighbors=1).fit([[0.], [1.]], [0.2, 0.7])
+
+
+def test_steel_grouping_and_processing_features():
+    lab = Path(__file__).resolve().parents[1]
+    spec = DATASETS["regression"]
+    data = load_dataset(lab, "regression").drop_duplicates()
+    inputs = data.drop(columns=spec["excluded"])
+    target = data[spec["target"]]
+    groups = steel_groups(inputs)
+    assert groups.nunique() == 346
+    assert inputs[STEEL_PROCESS].groupby(groups).nunique().max() > 1
+
+    baseline = make_pipeline(inputs, "regression", "raw")[:-1].fit_transform(inputs, target)
+    features = make_pipeline(inputs, "regression", "raw_processing")[:-1].fit_transform(inputs, target)
+    np.testing.assert_array_equal(baseline, inputs[STEEL_COMPOSITION].to_numpy())
+    np.testing.assert_array_equal(features[:, :baseline.shape[1]], baseline)
+    indicators = features[:, baseline.shape[1]:]
+    assert indicators.shape[1] == len(STEEL_PROCESS_PATTERNS)
+    assert set(np.unique(indicators)) == {0, 1}

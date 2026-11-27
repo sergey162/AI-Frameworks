@@ -1,0 +1,10 @@
+{
+  "classification": {
+    "baseline": 0.0,
+    "improved": 0.0
+  },
+  "regression": {
+    "baseline": 2.788472622478387,
+    "improved": 1.0124457390505843
+  }
+}

@@ -1,0 +1,9 @@
+task,model,unique_fraction,expected_unique_fraction
+classification,sklearn_baseline,0.6320011111111111,0.6321256683238479
+classification,sklearn_improved,0.6320115277777778,0.6321256683238479
+classification,custom_baseline,0.6323336111111112,0.6321256683238479
+classification,custom_improved,0.6321690277777777,0.6321256683238479
+regression,sklearn_baseline,0.6319423558897244,0.6322358393778331
+regression,sklearn_improved,0.6325187969924813,0.6322358393778331
+regression,custom_baseline,0.6330513784461154,0.6322358393778331
+regression,custom_improved,0.6350250626566415,0.6322358393778331

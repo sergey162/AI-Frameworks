@@ -1,0 +1,852 @@
+task,stage,Объектов в узле,Признак своей,Признак sklearn,Выигрыш своей,Выигрыш sklearn,Разность выигрышей,Разбиение train
+classification,baseline,36000,categorical__previous_loan_defaults_on_file_No,categorical__previous_loan_defaults_on_file_Yes,0.1016943725782124,0.1016943725782124,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,numeric__cb_person_cred_hist_length,0.375,0.375,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,8,numeric__person_age,numeric__person_income,0.1607142857142857,0.1607142857142857,0.0,совпадает
+classification,baseline,26,categorical__person_gender_female,categorical__person_gender_male,0.05638705186216492,0.05638705186216492,0.0,потомки переставлены
+classification,baseline,5,numeric__person_age,numeric__cb_person_cred_hist_length,0.32,0.32,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__loan_intent_HOMEIMPROVEMENT,0.5,0.5,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__cb_person_cred_hist_length,0.125,0.125,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,5,numeric__credit_score,categorical__loan_intent_MEDICAL,0.21333333333333332,0.21333333333333332,0.0,различается
+classification,baseline,9,numeric__loan_amnt,numeric__loan_percent_income,0.30864197530864196,0.30864197530864196,0.0,совпадает
+classification,baseline,5,numeric__person_income,numeric__credit_score,0.32,0.32,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,numeric__loan_percent_income,0.375,0.375,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__person_emp_exp,0.11111111111111116,0.11111111111111116,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__cb_person_cred_hist_length,0.27777777777777785,0.27777777777777785,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,55,numeric__loan_percent_income,numeric__credit_score,0.04361043590990115,0.04361043590990115,0.0,различается
+classification,baseline,18,numeric__person_age,numeric__cb_person_cred_hist_length,0.07901234567901226,0.07901234567901226,0.0,совпадает
+classification,baseline,10,numeric__person_age,numeric__person_emp_exp,0.18000000000000008,0.18000000000000008,0.0,совпадает
+classification,baseline,8,numeric__person_emp_exp,numeric__credit_score,0.16666666666666669,0.16666666666666669,0.0,различается
+classification,baseline,37,numeric__loan_amnt,numeric__credit_score,0.09782948972138164,0.09782948972138164,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,12,numeric__loan_percent_income,numeric__cb_person_cred_hist_length,0.15277777777777782,0.15277777777777782,0.0,потомки переставлены
+classification,baseline,6,numeric__person_income,categorical__person_gender_female,0.27777777777777785,0.27777777777777785,0.0,потомки переставлены
+classification,baseline,6,numeric__person_emp_exp,categorical__person_education_Doctorate,0.17777777777777773,0.17777777777777773,0.0,различается
+classification,baseline,7,numeric__cb_person_cred_hist_length,categorical__loan_intent_HOMEIMPROVEMENT,0.10204081632653063,0.10204081632653063,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_income,categorical__loan_intent_PERSONAL,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,потомки переставлены
+classification,baseline,33,categorical__person_gender_female,categorical__person_gender_male,0.006121824303642498,0.006121824303642498,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__person_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,6,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,120,categorical__person_home_ownership_MORTGAGE,categorical__person_home_ownership_OTHER,0.015986467236467187,0.015986467236467187,0.0,потомки переставлены
+classification,baseline,23,numeric__person_age,numeric__loan_percent_income,0.08899514437154821,0.08899514437154821,0.0,различается
+classification,baseline,7,numeric__person_age,numeric__credit_score,0.2448979591836735,0.2448979591836735,0.0,потомки переставлены
+classification,baseline,46,numeric__person_age,numeric__person_emp_exp,0.024280613316530125,0.024280613316530125,0.0,совпадает
+classification,baseline,5,numeric__person_income,numeric__cb_person_cred_hist_length,0.12000000000000002,0.12000000000000002,0.0,различается
+classification,baseline,8,numeric__person_income,numeric__loan_amnt,0.21875,0.21875,0.0,совпадает
+classification,baseline,3,numeric__loan_percent_income,categorical__person_home_ownership_OTHER,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,18,numeric__loan_percent_income,numeric__credit_score,0.037986704653371284,0.037986704653371284,0.0,различается
+classification,baseline,3,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,27,numeric__credit_score,categorical__person_education_Associate,0.04938271604938267,0.04938271604938267,0.0,различается
+classification,baseline,18,numeric__person_age,numeric__person_emp_exp,0.1111111111111111,0.1111111111111111,0.0,совпадает
+classification,baseline,8,numeric__loan_percent_income,numeric__credit_score,0.16666666666666669,0.16666666666666669,0.0,различается
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,numeric__person_income,numeric__cb_person_cred_hist_length,0.10204081632653063,0.10204081632653063,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,13,numeric__credit_score,categorical__person_education_High School,0.13770844540075314,0.13770844540075314,0.0,различается
+classification,baseline,11,numeric__loan_amnt,numeric__loan_percent_income,0.07438016528925621,0.07438016528925621,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_Associate,0.5,0.5,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,categorical__person_education_High School,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,categorical__person_education_High School,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,11,numeric__person_age,numeric__loan_percent_income,0.2361275088547816,0.2361275088547816,0.0,различается
+classification,baseline,31,numeric__person_income,numeric__loan_amnt,0.027422415376140093,0.027422415376140093,0.0,различается
+classification,baseline,2,numeric__person_age,categorical__person_education_Bachelor,0.5,0.5,0.0,потомки переставлены
+classification,baseline,13,numeric__loan_amnt,numeric__credit_score,0.11400394477317546,0.11400394477317548,1.3877787807814457e-17,различается
+classification,baseline,4,categorical__person_gender_female,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,5,numeric__person_emp_exp,numeric__cb_person_cred_hist_length,0.12000000000000002,0.12000000000000002,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,57,numeric__loan_amnt,categorical__person_education_High School,0.009497427779976232,0.009497427779976232,0.0,различается
+classification,baseline,8,numeric__person_income,numeric__credit_score,0.28125,0.28125,0.0,различается
+classification,baseline,4,numeric__person_age,numeric__credit_score,0.375,0.375,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,4,numeric__person_emp_exp,categorical__person_education_Master,0.375,0.375,0.0,совпадает
+classification,baseline,4,numeric__cb_person_cred_hist_length,categorical__person_gender_male,0.375,0.375,0.0,совпадает
+classification,baseline,10,numeric__person_income,numeric__loan_amnt,0.24500000000000002,0.24500000000000002,0.0,совпадает
+classification,baseline,8,numeric__person_age,numeric__cb_person_cred_hist_length,0.21875,0.21875,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__cb_person_cred_hist_length,0.375,0.375,0.0,совпадает
+classification,baseline,4,numeric__person_income,numeric__credit_score,0.375,0.375,0.0,потомки переставлены
+classification,baseline,14,numeric__person_income,numeric__loan_percent_income,0.15328798185941042,0.1532879818594104,2.7755575615628914e-17,потомки переставлены
+classification,baseline,5,numeric__person_income,numeric__loan_percent_income,0.32,0.32,0.0,потомки переставлены
+classification,baseline,9,numeric__person_income,numeric__credit_score,0.15123456790123452,0.15123456790123452,0.0,различается
+classification,baseline,17,numeric__person_income,numeric__loan_amnt,0.10298236941835556,0.10298236941835556,0.0,различается
+classification,baseline,8,numeric__credit_score,categorical__person_education_Associate,0.16666666666666669,0.16666666666666669,0.0,различается
+classification,baseline,16,numeric__person_income,numeric__loan_percent_income,0.08877840909090912,0.08877840909090912,0.0,потомки переставлены
+classification,baseline,5,numeric__credit_score,categorical__person_gender_female,0.12000000000000002,0.12000000000000002,0.0,различается
+classification,baseline,6,numeric__person_income,numeric__cb_person_cred_hist_length,0.27777777777777785,0.27777777777777785,0.0,потомки переставлены
+classification,baseline,17,categorical__person_gender_female,categorical__person_gender_male,0.055363321799307974,0.055363321799307974,0.0,потомки переставлены
+classification,baseline,9,numeric__person_income,numeric__loan_percent_income,0.1111111111111111,0.1111111111111111,0.0,потомки переставлены
+classification,baseline,146,numeric__person_age,numeric__cb_person_cred_hist_length,0.016935635203602934,0.016935635203602934,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,12,numeric__person_age,numeric__cb_person_cred_hist_length,0.07407407407407403,0.07407407407407411,8.326672684688674e-17,различается
+classification,baseline,3,numeric__person_age,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,6,numeric__person_income,numeric__credit_score,0.055555555555555615,0.055555555555555615,0.0,различается
+classification,baseline,9,numeric__loan_percent_income,categorical__loan_intent_HOMEIMPROVEMENT,0.08641975308641975,0.08641975308641975,0.0,различается
+classification,baseline,4,numeric__person_income,categorical__person_education_Associate,0.375,0.375,0.0,совпадает
+classification,baseline,16,numeric__loan_amnt,categorical__person_education_Bachelor,0.12760416666666669,0.12760416666666669,0.0,различается
+classification,baseline,2,numeric__person_age,categorical__person_gender_female,0.5,0.5,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__cb_person_cred_hist_length,0.375,0.375,0.0,совпадает
+classification,baseline,4,numeric__person_emp_exp,numeric__cb_person_cred_hist_length,0.375,0.375,0.0,совпадает
+classification,baseline,12,numeric__loan_amnt,numeric__loan_percent_income,0.07777777777777783,0.07777777777777783,0.0,совпадает
+classification,baseline,5,numeric__person_income,categorical__loan_intent_DEBTCONSOLIDATION,0.21333333333333332,0.21333333333333332,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__person_emp_exp,0.11111111111111109,0.11111111111111109,0.0,различается
+classification,baseline,4,numeric__person_age,categorical__person_gender_female,0.16666666666666669,0.16666666666666669,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,categorical__loan_intent_PERSONAL,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,36,numeric__person_age,numeric__person_income,0.040544332210998846,0.040544332210998846,0.0,различается
+classification,baseline,25,numeric__loan_percent_income,categorical__loan_intent_PERSONAL,0.06453333333333333,0.06453333333333333,0.0,различается
+classification,baseline,3,numeric__person_age,categorical__loan_intent_PERSONAL,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,30,numeric__loan_amnt,numeric__loan_percent_income,0.0600766283524905,0.0600766283524905,0.0,совпадает
+classification,baseline,4,numeric__person_income,numeric__person_emp_exp,0.375,0.375,0.0,совпадает
+classification,baseline,78,categorical__person_gender_female,categorical__person_gender_male,0.02410694718387031,0.02410694718387031,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_income,categorical__loan_intent_EDUCATION,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,6,numeric__person_age,categorical__loan_intent_MEDICAL,0.11111111111111116,0.11111111111111116,0.0,различается
+classification,baseline,13,numeric__person_age,numeric__cb_person_cred_hist_length,0.13770844540075314,0.13770844540075314,0.0,совпадает
+classification,baseline,11,numeric__person_income,numeric__cb_person_cred_hist_length,0.07438016528925621,0.07438016528925621,0.0,различается
+classification,baseline,18,categorical__person_gender_female,categorical__person_gender_male,0.10974827641494304,0.10974827641494304,0.0,потомки переставлены
+classification,baseline,11,numeric__loan_amnt,numeric__credit_score,0.1652892561983471,0.1652892561983471,0.0,совпадает
+classification,baseline,18,numeric__person_income,categorical__loan_intent_PERSONAL,0.0160493827160494,0.0160493827160494,0.0,различается
+classification,baseline,4,numeric__person_income,categorical__loan_intent_MEDICAL,0.375,0.375,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,31,numeric__person_emp_exp,numeric__loan_amnt,0.026158096810075766,0.026158096810075766,0.0,различается
+classification,baseline,3,numeric__person_income,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,4,numeric__loan_amnt,categorical__loan_intent_MEDICAL,0.375,0.375,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,2,numeric__person_income,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,4,numeric__person_emp_exp,categorical__person_education_Bachelor,0.375,0.375,0.0,потомки переставлены
+classification,baseline,42,numeric__person_income,numeric__cb_person_cred_hist_length,0.012558869701726863,0.012558869701726863,0.0,различается
+classification,baseline,38,numeric__loan_amnt,numeric__loan_percent_income,0.09307479224376732,0.09307479224376732,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__person_education_Associate,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,4,numeric__loan_amnt,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,6,numeric__person_income,numeric__loan_amnt,0.17777777777777773,0.17777777777777773,0.0,совпадает
+classification,baseline,5,numeric__credit_score,categorical__loan_intent_MEDICAL,0.32,0.32,0.0,потомки переставлены
+classification,baseline,7,numeric__credit_score,categorical__person_education_High School,0.2448979591836735,0.2448979591836735,0.0,потомки переставлены
+classification,baseline,33,numeric__loan_amnt,numeric__loan_percent_income,0.06629935720844811,0.06629935720844811,0.0,совпадает
+classification,baseline,7,numeric__person_age,numeric__cb_person_cred_hist_length,0.26122448979591834,0.26122448979591834,0.0,совпадает
+classification,baseline,7,numeric__person_income,numeric__loan_percent_income,0.10204081632653063,0.10204081632653063,0.0,различается
+classification,baseline,42,numeric__loan_amnt,numeric__loan_percent_income,0.014739229024943231,0.014739229024943231,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__person_education_Bachelor,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,7,numeric__person_income,numeric__cb_person_cred_hist_length,0.21768707482993194,0.21768707482993194,0.0,различается
+classification,baseline,3,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,5,categorical__person_education_Master,categorical__loan_intent_MEDICAL,0.32,0.32,0.0,потомки переставлены
+classification,baseline,6,numeric__person_age,numeric__person_emp_exp,0.25,0.25,0.0,совпадает
+classification,baseline,4,numeric__person_income,numeric__cb_person_cred_hist_length,0.375,0.375,0.0,совпадает
+classification,baseline,33,numeric__person_age,numeric__person_emp_exp,0.05165289256198343,0.05165289256198343,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,4,numeric__person_income,numeric__loan_percent_income,0.375,0.375,0.0,совпадает
+classification,baseline,8,numeric__person_age,numeric__person_emp_exp,0.1607142857142857,0.1607142857142857,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,78,numeric__person_age,numeric__cb_person_cred_hist_length,0.0479289940828402,0.0479289940828402,0.0,совпадает
+classification,baseline,8,numeric__loan_amnt,numeric__loan_percent_income,0.09375,0.09375,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_gender_female,0.5,0.5,0.0,совпадает
+classification,baseline,4,numeric__loan_amnt,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,14,numeric__person_age,numeric__loan_percent_income,0.042517006802721066,0.042517006802721066,0.0,различается
+classification,baseline,9,numeric__person_age,numeric__person_income,0.19753086419753085,0.19753086419753085,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,7,numeric__person_emp_exp,numeric__loan_percent_income,0.2755102040816326,0.2755102040816326,0.0,различается
+classification,baseline,9,numeric__person_age,numeric__person_emp_exp,0.25396825396825395,0.25396825396825395,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__person_emp_exp,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,categorical__person_education_Bachelor,categorical__loan_intent_HOMEIMPROVEMENT,0.21768707482993194,0.21768707482993194,0.0,различается
+classification,baseline,5,numeric__loan_amnt,numeric__loan_percent_income,0.18,0.18,0.0,совпадает
+classification,baseline,4,numeric__person_income,numeric__loan_percent_income,0.125,0.125,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_Associate,0.5,0.5,0.0,совпадает
+classification,baseline,22,numeric__cb_person_cred_hist_length,numeric__credit_score,0.13388429752066108,0.13388429752066108,0.0,различается
+classification,baseline,25,numeric__loan_amnt,numeric__loan_percent_income,0.07680000000000006,0.07680000000000006,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__cb_person_cred_hist_length,0.21333333333333332,0.21333333333333332,0.0,различается
+classification,baseline,24,numeric__loan_amnt,numeric__loan_percent_income,0.039802631578947346,0.039802631578947346,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__loan_amnt,0.21333333333333332,0.21333333333333332,0.0,различается
+classification,baseline,2,numeric__person_income,categorical__person_education_High School,0.5,0.5,0.0,потомки переставлены
+classification,baseline,8,numeric__person_income,categorical__person_education_Master,0.16666666666666669,0.16666666666666669,0.0,различается
+classification,baseline,8,categorical__person_gender_female,categorical__person_gender_male,0.05208333333333334,0.05208333333333334,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,6,numeric__person_income,numeric__loan_percent_income,0.25,0.25,0.0,различается
+classification,baseline,10,numeric__person_income,numeric__credit_score,0.14222222222222225,0.14222222222222225,0.0,различается
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,7,numeric__loan_amnt,numeric__loan_percent_income,0.17006802721088426,0.17006802721088426,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,16,numeric__person_income,categorical__loan_intent_MEDICAL,0.05208333333333334,0.05208333333333334,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__person_emp_exp,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,numeric__loan_amnt,numeric__loan_percent_income,0.2448979591836735,0.2448979591836735,0.0,совпадает
+classification,baseline,6,numeric__person_emp_exp,numeric__loan_amnt,0.27777777777777785,0.27777777777777785,0.0,потомки переставлены
+classification,baseline,8,numeric__person_age,numeric__cb_person_cred_hist_length,0.46875,0.46875,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,34,numeric__loan_amnt,numeric__loan_percent_income,0.02768166089965388,0.02768166089965388,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_Master,0.5,0.5,0.0,совпадает
+classification,baseline,6,numeric__person_income,categorical__person_education_High School,0.25,0.25,0.0,различается
+classification,baseline,31,numeric__loan_amnt,categorical__person_gender_female,0.0835871724529373,0.0835871724529373,0.0,различается
+classification,baseline,18,numeric__loan_amnt,numeric__loan_percent_income,0.08169934640522876,0.08169934640522876,0.0,совпадает
+classification,baseline,6,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,18,numeric__credit_score,categorical__person_education_Associate,0.0160493827160494,0.0160493827160494,0.0,различается
+classification,baseline,5,numeric__person_emp_exp,numeric__loan_amnt,0.32,0.32,0.0,потомки переставлены
+classification,baseline,10,numeric__loan_amnt,numeric__loan_percent_income,0.08000000000000007,0.08000000000000007,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_Associate,0.5,0.5,0.0,потомки переставлены
+classification,baseline,49,numeric__loan_amnt,numeric__credit_score,0.044981257809246146,0.044981257809246146,0.0,различается
+classification,baseline,7,numeric__person_age,numeric__credit_score,0.14693877551020407,0.14693877551020407,0.0,различается
+classification,baseline,5,numeric__person_age,numeric__credit_score,0.32,0.32,0.0,совпадает
+classification,baseline,17,numeric__person_age,numeric__loan_percent_income,0.09490855165595653,0.09490855165595653,0.0,различается
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,совпадает
+classification,baseline,40,numeric__loan_amnt,numeric__loan_percent_income,0.008333333333333259,0.008333333333333259,0.0,совпадает
+classification,baseline,15,numeric__loan_amnt,numeric__loan_percent_income,0.10730158730158727,0.10730158730158727,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,8,numeric__person_age,numeric__loan_percent_income,0.125,0.125,0.0,различается
+classification,baseline,10,numeric__person_age,numeric__cb_person_cred_hist_length,0.07999999999999999,0.07999999999999999,0.0,различается
+classification,baseline,4,numeric__person_income,numeric__person_emp_exp,0.125,0.125,0.0,различается
+classification,baseline,45,categorical__loan_intent_DEBTCONSOLIDATION,categorical__loan_intent_MEDICAL,0.04569169960474303,0.04569169960474303,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,потомки переставлены
+classification,baseline,6,numeric__person_age,numeric__person_emp_exp,0.17777777777777773,0.17777777777777773,0.0,совпадает
+classification,baseline,5,numeric__person_emp_exp,numeric__credit_score,0.12000000000000002,0.12000000000000002,0.0,различается
+classification,baseline,9,numeric__loan_amnt,numeric__credit_score,0.15123456790123452,0.15123456790123452,0.0,потомки переставлены
+classification,baseline,3,numeric__person_emp_exp,categorical__loan_intent_PERSONAL,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,10,numeric__person_income,numeric__credit_score,0.12000000000000002,0.12000000000000002,0.0,различается
+classification,baseline,12,numeric__loan_amnt,numeric__loan_percent_income,0.16666666666666666,0.16666666666666666,0.0,совпадает
+classification,baseline,9,numeric__credit_score,categorical__person_education_High School,0.17777777777777778,0.17777777777777778,0.0,различается
+classification,baseline,3,numeric__loan_amnt,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,13,numeric__person_emp_exp,numeric__loan_amnt,0.09861932938856008,0.09861932938856008,0.0,различается
+classification,baseline,8,numeric__loan_amnt,numeric__loan_percent_income,0.21875,0.21875,0.0,совпадает
+classification,baseline,9,categorical__person_gender_female,categorical__person_gender_male,0.2777777777777778,0.2777777777777778,0.0,потомки переставлены
+classification,baseline,4,numeric__loan_percent_income,categorical__person_education_Master,0.375,0.375,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,categorical__person_gender_female,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,7,numeric__loan_percent_income,numeric__credit_score,0.10204081632653063,0.10204081632653063,0.0,потомки переставлены
+classification,baseline,6,numeric__person_income,numeric__person_emp_exp,0.27777777777777785,0.27777777777777785,0.0,совпадает
+classification,baseline,18,numeric__loan_amnt,numeric__loan_percent_income,0.16327160493827161,0.16327160493827161,0.0,совпадает
+classification,baseline,8,numeric__person_age,numeric__loan_amnt,0.05208333333333334,0.05208333333333334,0.0,различается
+classification,baseline,8,numeric__person_age,numeric__cb_person_cred_hist_length,0.09375,0.09375,0.0,различается
+classification,baseline,4,numeric__person_emp_exp,numeric__loan_amnt,0.375,0.375,0.0,совпадает
+classification,baseline,10,numeric__loan_amnt,categorical__person_education_Bachelor,0.046666666666666745,0.046666666666666745,0.0,различается
+classification,baseline,15,numeric__credit_score,categorical__person_education_Bachelor,0.05333333333333335,0.05333333333333335,0.0,различается
+classification,baseline,7,numeric__person_age,numeric__person_income,0.17006802721088426,0.17006802721088426,0.0,различается
+classification,baseline,14,numeric__credit_score,categorical__loan_intent_DEBTCONSOLIDATION,0.0374149659863946,0.0374149659863946,0.0,различается
+classification,baseline,2,numeric__person_income,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,потомки переставлены
+classification,baseline,43,numeric__loan_amnt,numeric__loan_percent_income,0.03718869916814749,0.03718869916814749,0.0,совпадает
+classification,baseline,13,numeric__person_age,numeric__credit_score,0.11932938856015778,0.11932938856015778,0.0,потомки переставлены
+classification,baseline,15,numeric__loan_amnt,numeric__loan_percent_income,0.09920634920634917,0.09920634920634917,0.0,совпадает
+classification,baseline,7,numeric__person_age,numeric__credit_score,0.2755102040816326,0.2755102040816326,0.0,различается
+classification,baseline,8,numeric__person_age,numeric__cb_person_cred_hist_length,0.21875,0.21875,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,5,numeric__person_income,numeric__loan_amnt,0.48,0.48,0.0,потомки переставлены
+classification,baseline,2,numeric__person_income,categorical__person_gender_male,0.5,0.5,0.0,совпадает
+classification,baseline,24,categorical__person_gender_female,categorical__person_gender_male,0.07777777777777783,0.07777777777777783,0.0,потомки переставлены
+classification,baseline,12,numeric__person_emp_exp,numeric__loan_amnt,0.10227272727272729,0.10227272727272729,0.0,различается
+classification,baseline,5,numeric__person_age,numeric__cb_person_cred_hist_length,0.32,0.32,0.0,совпадает
+classification,baseline,5,numeric__person_emp_exp,numeric__credit_score,0.32,0.32,0.0,совпадает
+classification,baseline,5,numeric__person_income,categorical__person_education_High School,0.32,0.32,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,categorical__person_education_High School,0.5,0.5,0.0,потомки переставлены
+classification,baseline,73,numeric__loan_amnt,numeric__loan_percent_income,0.027166766393921443,0.027166766393921443,0.0,совпадает
+classification,baseline,10,numeric__person_income,categorical__loan_intent_PERSONAL,0.14222222222222225,0.14222222222222225,0.0,совпадает
+classification,baseline,9,categorical__person_gender_female,categorical__person_gender_male,0.08641975308641975,0.08641975308641975,0.0,потомки переставлены
+classification,baseline,2,numeric__person_income,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,совпадает
+classification,baseline,23,numeric__person_income,numeric__cb_person_cred_hist_length,0.067212770426381,0.067212770426381,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__person_income,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__loan_intent_DEBTCONSOLIDATION,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,18,numeric__person_age,numeric__credit_score,0.09336419753086418,0.09336419753086418,0.0,различается
+classification,baseline,3,numeric__person_age,categorical__loan_intent_MEDICAL,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,8,numeric__person_income,numeric__loan_amnt,0.09375,0.09375,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,потомки переставлены
+classification,baseline,4,numeric__loan_amnt,numeric__loan_percent_income,0.375,0.375,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,4,numeric__person_income,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__loan_amnt,0.375,0.375,0.0,совпадает
+classification,baseline,16,numeric__loan_amnt,numeric__loan_percent_income,0.06875,0.06875,0.0,совпадает
+classification,baseline,5,numeric__loan_amnt,numeric__loan_percent_income,0.21333333333333332,0.21333333333333332,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__person_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,22,numeric__loan_amnt,numeric__loan_percent_income,0.1446634173906901,0.1446634173906901,0.0,совпадает
+classification,baseline,4,numeric__person_income,numeric__person_emp_exp,0.375,0.375,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,numeric__person_income,0.375,0.375,0.0,потомки переставлены
+classification,baseline,4,numeric__person_income,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,4,numeric__person_income,categorical__person_education_Master,0.5,0.5,0.0,потомки переставлены
+classification,baseline,5,numeric__person_age,numeric__person_income,0.32,0.32,0.0,потомки переставлены
+classification,baseline,8,numeric__loan_amnt,numeric__loan_percent_income,0.1116071428571429,0.1116071428571429,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__person_gender_female,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,потомки переставлены
+classification,baseline,2,numeric__person_income,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,6,numeric__loan_amnt,numeric__loan_percent_income,0.2222222222222222,0.2222222222222222,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,5,numeric__loan_amnt,numeric__loan_percent_income,0.32,0.32,0.0,совпадает
+classification,baseline,7,numeric__person_age,numeric__cb_person_cred_hist_length,0.26122448979591834,0.26122448979591834,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,numeric__person_age,numeric__cb_person_cred_hist_length,0.4081632653061224,0.4081632653061224,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,18,numeric__loan_percent_income,numeric__cb_person_cred_hist_length,0.012345679012345685,0.012345679012345685,0.0,различается
+classification,baseline,8,numeric__person_income,numeric__loan_amnt,0.16666666666666669,0.16666666666666669,0.0,совпадает
+classification,baseline,6,numeric__person_income,numeric__loan_percent_income,0.17777777777777773,0.17777777777777773,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_income,0.5,0.5,0.0,совпадает
+classification,baseline,104,numeric__person_age,numeric__person_emp_exp,0.027232383001613715,0.027232383001613715,0.0,совпадает
+classification,baseline,99,numeric__person_income,numeric__person_emp_exp,0.012913223140495894,0.012913223140495894,0.0,различается
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,numeric__person_income,numeric__loan_amnt,0.2448979591836735,0.2448979591836735,0.0,совпадает
+classification,baseline,18,numeric__person_age,numeric__cb_person_cred_hist_length,0.027777777777777776,0.027777777777777776,0.0,различается
+classification,baseline,23,numeric__person_age,numeric__cb_person_cred_hist_length,0.01965973534971637,0.01965973534971637,0.0,различается
+classification,baseline,2,numeric__person_income,categorical__person_education_Associate,0.5,0.5,0.0,потомки переставлены
+classification,baseline,6,numeric__person_income,categorical__person_education_High School,0.25,0.25,0.0,различается
+classification,baseline,5,numeric__person_income,numeric__cb_person_cred_hist_length,0.32,0.32,0.0,потомки переставлены
+classification,baseline,9,numeric__person_income,numeric__loan_percent_income,0.15123456790123452,0.15123456790123452,0.0,потомки переставлены
+classification,baseline,8,numeric__credit_score,categorical__person_education_High School,0.09375,0.09375,0.0,различается
+classification,baseline,6,numeric__person_income,numeric__credit_score,0.17777777777777773,0.17777777777777773,0.0,различается
+classification,baseline,6,numeric__credit_score,categorical__person_gender_male,0.2222222222222222,0.2222222222222222,0.0,различается
+classification,baseline,2,numeric__person_income,numeric__credit_score,0.5,0.5,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__person_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,6,numeric__person_income,numeric__person_emp_exp,0.11111111111111116,0.11111111111111116,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_High School,0.5,0.5,0.0,совпадает
+classification,baseline,13,numeric__credit_score,categorical__person_education_High School,0.055226824457593734,0.055226824457593734,0.0,различается
+classification,baseline,7,numeric__person_income,numeric__cb_person_cred_hist_length,0.21768707482993194,0.21768707482993194,0.0,различается
+classification,baseline,15,numeric__person_income,numeric__loan_amnt,0.04000000000000001,0.040000000000000036,2.7755575615628914e-17,различается
+classification,baseline,5,numeric__person_income,categorical__person_gender_male,0.48,0.48,0.0,совпадает
+classification,baseline,10,categorical__person_gender_female,categorical__person_gender_male,0.21333333333333332,0.21333333333333332,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,18,numeric__person_emp_exp,numeric__cb_person_cred_hist_length,0.04938271604938274,0.04938271604938274,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__person_income,0.125,0.125,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__loan_amnt,0.32,0.32,0.0,совпадает
+classification,baseline,42,numeric__loan_amnt,numeric__loan_percent_income,0.03011448481831754,0.03011448481831754,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,18,categorical__person_gender_female,categorical__person_gender_male,0.038800705467372146,0.038800705467372146,0.0,потомки переставлены
+classification,baseline,7,numeric__credit_score,categorical__person_education_High School,0.17006802721088426,0.17006802721088426,0.0,различается
+classification,baseline,2,numeric__person_income,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,7,numeric__credit_score,categorical__person_education_Bachelor,0.2448979591836735,0.2448979591836735,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,numeric__credit_score,0.375,0.375,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__person_emp_exp,0.375,0.375,0.0,совпадает
+classification,baseline,4,categorical__person_gender_female,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,categorical__person_gender_female,0.5,0.5,0.0,совпадает
+classification,baseline,23,categorical__person_gender_female,categorical__person_gender_male,0.16543506902675148,0.16543506902675148,0.0,потомки переставлены
+classification,baseline,4,numeric__person_income,numeric__credit_score,0.375,0.375,0.0,совпадает
+classification,baseline,11,numeric__credit_score,categorical__person_education_High School,0.15495867768595037,0.15495867768595037,0.0,различается
+classification,baseline,10,numeric__loan_amnt,numeric__credit_score,0.12000000000000002,0.12000000000000002,0.0,различается
+classification,baseline,2,numeric__person_income,categorical__person_gender_female,0.5,0.5,0.0,потомки переставлены
+classification,baseline,4,numeric__loan_amnt,categorical__person_education_Bachelor,0.375,0.375,0.0,совпадает
+classification,baseline,5,numeric__loan_amnt,numeric__loan_percent_income,0.48,0.48,0.0,совпадает
+classification,baseline,9,numeric__person_age,numeric__cb_person_cred_hist_length,0.08641975308641975,0.08641975308641975,0.0,совпадает
+classification,baseline,2,numeric__person_income,categorical__person_education_Associate,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__loan_amnt,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,4,numeric__loan_amnt,numeric__credit_score,0.375,0.375,0.0,потомки переставлены
+classification,baseline,5,numeric__person_age,numeric__credit_score,0.32,0.32,0.0,совпадает
+classification,baseline,23,numeric__loan_amnt,numeric__loan_percent_income,0.06874033339061686,0.06874033339061686,0.0,различается
+classification,baseline,7,numeric__cb_person_cred_hist_length,categorical__person_education_Bachelor,0.2448979591836735,0.2448979591836735,0.0,потомки переставлены
+classification,baseline,6,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,categorical__person_gender_female,0.16666666666666669,0.16666666666666669,0.0,различается
+classification,baseline,4,numeric__person_income,numeric__credit_score,0.5,0.5,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,потомки переставлены
+classification,baseline,17,numeric__person_age,numeric__person_emp_exp,0.09731833910034601,0.09731833910034601,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,145,categorical__person_gender_female,categorical__person_gender_male,0.03196507405865257,0.03196507405865257,0.0,потомки переставлены
+classification,baseline,4,numeric__person_emp_exp,numeric__credit_score,0.5,0.5,0.0,потомки переставлены
+classification,baseline,15,numeric__person_age,numeric__loan_percent_income,0.11076923076923079,0.11076923076923079,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,6,numeric__person_income,numeric__loan_amnt,0.2222222222222222,0.2222222222222222,0.0,различается
+classification,baseline,9,numeric__person_age,numeric__credit_score,0.19753086419753083,0.19753086419753083,0.0,различается
+classification,baseline,4,numeric__person_income,categorical__person_education_High School,0.375,0.375,0.0,совпадает
+classification,baseline,68,numeric__person_age,numeric__person_income,0.030198175526895268,0.030198175526895268,0.0,различается
+classification,baseline,3,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,14,numeric__loan_amnt,numeric__loan_percent_income,0.09183673469387751,0.09183673469387751,0.0,совпадает
+classification,baseline,7,numeric__person_age,numeric__person_emp_exp,0.14693877551020407,0.14693877551020407,0.0,совпадает
+classification,baseline,5,numeric__person_income,numeric__loan_amnt,0.21333333333333332,0.21333333333333332,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,10,numeric__loan_amnt,numeric__loan_percent_income,0.12000000000000002,0.12000000000000002,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__person_emp_exp,0.10000000000000002,0.10000000000000002,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,8,numeric__person_income,numeric__loan_amnt,0.21875,0.21875,0.0,совпадает
+classification,baseline,28,numeric__person_age,numeric__loan_percent_income,0.009353741496598575,0.009353741496598575,0.0,различается
+classification,baseline,41,categorical__person_gender_female,categorical__person_gender_male,0.06544857086201526,0.06544857086201526,0.0,потомки переставлены
+classification,baseline,21,numeric__person_emp_exp,numeric__credit_score,0.06122448979591835,0.06122448979591835,0.0,различается
+classification,baseline,6,numeric__person_age,numeric__person_income,0.27777777777777785,0.27777777777777785,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_income,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,48,numeric__person_income,numeric__loan_amnt,0.013624698067632965,0.013624698067632965,0.0,различается
+classification,baseline,2,numeric__person_income,categorical__person_education_Associate,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__person_income,0.125,0.125,0.0,различается
+classification,baseline,8,numeric__person_income,numeric__loan_amnt,0.21875,0.21875,0.0,совпадает
+classification,baseline,62,numeric__person_age,numeric__person_income,0.004524272723159813,0.004524272723159813,0.0,различается
+classification,baseline,5,numeric__person_income,numeric__person_emp_exp,0.12000000000000002,0.12000000000000002,0.0,потомки переставлены
+classification,baseline,14,numeric__person_income,numeric__loan_percent_income,0.17810760667903525,0.17810760667903525,0.0,потомки переставлены
+classification,baseline,2,numeric__person_income,categorical__person_gender_female,0.5,0.5,0.0,совпадает
+classification,baseline,41,numeric__person_emp_exp,numeric__credit_score,0.008777148105242256,0.008777148105242256,0.0,различается
+classification,baseline,9,numeric__person_income,numeric__loan_percent_income,0.15123456790123452,0.15123456790123452,0.0,различается
+classification,baseline,2,numeric__person_age,numeric__person_income,0.5,0.5,0.0,совпадает
+classification,baseline,8,numeric__person_income,numeric__credit_score,0.1607142857142857,0.1607142857142857,0.0,различается
+classification,baseline,5,numeric__loan_amnt,numeric__loan_percent_income,0.32,0.32,0.0,совпадает
+classification,baseline,12,numeric__person_income,numeric__loan_percent_income,0.1262626262626263,0.1262626262626263,0.0,потомки переставлены
+classification,baseline,11,numeric__loan_amnt,categorical__person_gender_male,0.04407713498622592,0.04407713498622592,0.0,различается
+classification,baseline,7,numeric__loan_percent_income,numeric__credit_score,0.26122448979591834,0.26122448979591834,0.0,различается
+classification,baseline,9,numeric__person_age,numeric__person_income,0.17636684303350977,0.17636684303350977,0.0,совпадает
+classification,baseline,7,numeric__loan_amnt,numeric__loan_percent_income,0.4081632653061224,0.4081632653061224,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__cb_person_cred_hist_length,0.375,0.375,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,categorical__person_education_Associate,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__credit_score,0.32,0.32,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,17,numeric__person_emp_exp,numeric__loan_amnt,0.022491349480968884,0.022491349480968884,0.0,различается
+classification,baseline,6,numeric__person_income,categorical__person_gender_female,0.2222222222222222,0.2222222222222222,0.0,различается
+classification,baseline,5,numeric__person_income,categorical__person_gender_female,0.32,0.32,0.0,потомки переставлены
+classification,baseline,9,numeric__person_income,numeric__credit_score,0.08641975308641975,0.08641975308641975,0.0,различается
+classification,baseline,6,numeric__person_income,numeric__loan_amnt,0.27777777777777785,0.27777777777777785,0.0,совпадает
+classification,baseline,73,categorical__person_gender_female,categorical__person_gender_male,0.018319646617638703,0.018319646617638703,0.0,потомки переставлены
+classification,baseline,26,numeric__person_income,categorical__person_education_Doctorate,0.04733727810650885,0.04733727810650885,0.0,различается
+classification,baseline,20,numeric__cb_person_cred_hist_length,categorical__person_education_Master,0.0673684210526316,0.0673684210526316,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,потомки переставлены
+classification,baseline,13,numeric__person_age,numeric__person_emp_exp,0.1577909270216963,0.1577909270216963,0.0,совпадает
+classification,baseline,3,numeric__person_emp_exp,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,11,numeric__person_income,numeric__credit_score,0.04407713498622592,0.04407713498622592,0.0,различается
+classification,baseline,4,numeric__person_income,categorical__person_education_Master,0.375,0.375,0.0,потомки переставлены
+classification,baseline,18,numeric__loan_amnt,numeric__credit_score,0.16752136752136748,0.16752136752136748,0.0,различается
+classification,baseline,3,numeric__loan_amnt,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,32,numeric__person_income,numeric__credit_score,0.05670362903225812,0.05670362903225812,0.0,совпадает
+classification,baseline,5,categorical__person_gender_female,categorical__person_gender_male,0.32,0.32,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,потомки переставлены
+classification,baseline,8,numeric__loan_amnt,numeric__loan_percent_income,0.20833333333333334,0.20833333333333334,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,10,numeric__person_income,numeric__loan_amnt,0.18,0.18,0.0,различается
+classification,baseline,3,numeric__person_income,categorical__person_education_High School,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__person_emp_exp,0.48,0.48,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__credit_score,0.055555555555555615,0.055555555555555615,0.0,различается
+classification,baseline,4,numeric__person_income,numeric__loan_amnt,0.375,0.375,0.0,совпадает
+classification,baseline,22,numeric__person_age,numeric__cb_person_cred_hist_length,0.018558793678410897,0.018558793678410897,0.0,различается
+classification,baseline,3,numeric__person_age,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,127,categorical__person_home_ownership_MORTGAGE,categorical__person_home_ownership_OTHER,0.019054374108748218,0.019054374108748218,0.0,потомки переставлены
+classification,baseline,107,numeric__person_age,numeric__loan_amnt,0.012473693838301794,0.012473693838301794,0.0,различается
+classification,baseline,7,numeric__person_emp_exp,numeric__cb_person_cred_hist_length,0.17006802721088426,0.17006802721088426,0.0,различается
+classification,baseline,11,numeric__person_age,categorical__person_education_High School,0.17630853994490356,0.17630853994490356,0.0,различается
+classification,baseline,9,numeric__person_age,numeric__person_income,0.11111111111111109,0.1111111111111111,1.3877787807814457e-17,различается
+classification,baseline,8,numeric__loan_amnt,numeric__loan_percent_income,0.1607142857142857,0.1607142857142857,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__person_emp_exp,0.32,0.32,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_Master,0.5,0.5,0.0,совпадает
+classification,baseline,9,numeric__person_age,numeric__person_emp_exp,0.15123456790123452,0.15123456790123452,0.0,совпадает
+classification,baseline,8,numeric__person_age,numeric__cb_person_cred_hist_length,0.05208333333333334,0.05208333333333334,0.0,различается
+classification,baseline,27,numeric__person_income,numeric__loan_percent_income,0.05581935211564839,0.05581935211564839,0.0,различается
+classification,baseline,9,categorical__loan_intent_EDUCATION,categorical__loan_intent_PERSONAL,0.345679012345679,0.345679012345679,0.0,потомки переставлены
+classification,baseline,8,numeric__person_emp_exp,numeric__loan_amnt,0.21875,0.21875,0.0,потомки переставлены
+classification,baseline,12,numeric__loan_amnt,numeric__loan_percent_income,0.13611111111111107,0.13611111111111107,0.0,совпадает
+classification,baseline,5,numeric__person_income,numeric__loan_amnt,0.48,0.48,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,12,numeric__loan_amnt,numeric__credit_score,0.11574074074074076,0.11574074074074076,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__person_emp_exp,0.48,0.48,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__loan_intent_EDUCATION,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,35,numeric__credit_score,categorical__person_education_High School,0.0618429189857761,0.061842918985776076,2.7755575615628914e-17,различается
+classification,baseline,11,numeric__loan_amnt,numeric__loan_percent_income,0.1239669421487603,0.1239669421487603,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__cb_person_cred_hist_length,0.375,0.375,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_gender_female,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,numeric__person_age,numeric__cb_person_cred_hist_length,0.17006802721088426,0.17006802721088426,0.0,совпадает
+classification,baseline,6,numeric__person_income,numeric__person_emp_exp,0.055555555555555615,0.055555555555555615,0.0,различается
+classification,baseline,9,numeric__person_age,numeric__cb_person_cred_hist_length,0.11111111111111109,0.1111111111111111,1.3877787807814457e-17,различается
+classification,baseline,2,numeric__person_age,categorical__person_gender_female,0.5,0.5,0.0,потомки переставлены
+classification,baseline,2,numeric__person_income,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__person_gender_female,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,numeric__credit_score,0.375,0.375,0.0,совпадает
+classification,baseline,8,categorical__loan_intent_PERSONAL,categorical__loan_intent_VENTURE,0.26041666666666663,0.26041666666666663,0.0,потомки переставлены
+classification,baseline,13,numeric__loan_percent_income,numeric__credit_score,0.14201183431952666,0.14201183431952666,0.0,потомки переставлены
+classification,baseline,19,numeric__person_income,numeric__credit_score,0.09972299168975073,0.09972299168975073,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,35,categorical__person_gender_female,categorical__person_gender_male,0.05370569280343714,0.05370569280343714,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,numeric__person_emp_exp,0.125,0.125,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,12,numeric__person_income,numeric__credit_score,0.07777777777777783,0.07777777777777783,0.0,различается
+classification,baseline,5,numeric__person_age,numeric__cb_person_cred_hist_length,0.12000000000000002,0.12000000000000002,0.0,совпадает
+classification,baseline,64,numeric__person_age,numeric__person_emp_exp,0.02430555555555558,0.02430555555555558,0.0,совпадает
+classification,baseline,7,numeric__person_age,categorical__person_gender_female,0.05442176870748302,0.05442176870748302,0.0,различается
+classification,baseline,6,numeric__person_income,numeric__person_emp_exp,0.27777777777777785,0.27777777777777785,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,categorical__person_education_Associate,0.5,0.5,0.0,совпадает
+classification,baseline,5,numeric__loan_amnt,categorical__person_gender_female,0.21333333333333332,0.21333333333333332,0.0,потомки переставлены
+classification,baseline,6,numeric__loan_amnt,numeric__loan_percent_income,0.25,0.25,0.0,совпадает
+classification,baseline,4,numeric__person_income,categorical__person_education_High School,0.375,0.375,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__person_income,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,4,numeric__person_emp_exp,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__credit_score,0.2222222222222222,0.2222222222222222,0.0,различается
+classification,baseline,7,numeric__person_income,numeric__cb_person_cred_hist_length,0.26122448979591834,0.26122448979591834,0.0,потомки переставлены
+classification,baseline,5,numeric__person_age,numeric__cb_person_cred_hist_length,0.32,0.32,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_Master,0.5,0.5,0.0,потомки переставлены
+classification,baseline,4,numeric__credit_score,categorical__loan_intent_PERSONAL,0.5,0.5,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__person_emp_exp,0.5,0.5,0.0,совпадает
+classification,baseline,5,numeric__person_income,categorical__person_gender_male,0.32,0.32,0.0,совпадает
+classification,baseline,9,numeric__loan_amnt,numeric__loan_percent_income,0.08641975308641975,0.08641975308641975,0.0,различается
+classification,baseline,11,numeric__credit_score,categorical__loan_intent_PERSONAL,0.1057851239669421,0.1057851239669421,0.0,различается
+classification,baseline,6,categorical__person_education_Bachelor,categorical__loan_intent_HOMEIMPROVEMENT,0.27777777777777785,0.27777777777777785,0.0,совпадает
+classification,baseline,20,numeric__cb_person_cred_hist_length,numeric__credit_score,0.07605263157894733,0.07605263157894733,0.0,различается
+classification,baseline,8,categorical__loan_intent_DEBTCONSOLIDATION,categorical__loan_intent_MEDICAL,0.3,0.3,0.0,различается
+classification,baseline,33,numeric__cb_person_cred_hist_length,categorical__loan_intent_VENTURE,0.05515381083562902,0.05515381083562902,0.0,потомки переставлены
+classification,baseline,5,numeric__person_age,numeric__person_emp_exp,0.12000000000000002,0.12000000000000002,0.0,совпадает
+classification,baseline,4,numeric__credit_score,categorical__person_education_Associate,0.375,0.375,0.0,совпадает
+classification,baseline,57,numeric__loan_amnt,numeric__loan_percent_income,0.07185921459996737,0.07185921459996737,0.0,совпадает
+classification,baseline,48,numeric__person_age,numeric__person_emp_exp,0.029550827423167874,0.029550827423167874,0.0,совпадает
+classification,baseline,8,categorical__person_gender_female,categorical__person_gender_male,0.46875,0.46875,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,46,numeric__loan_amnt,numeric__loan_percent_income,0.03189981096408314,0.03189981096408314,0.0,совпадает
+classification,baseline,4,numeric__loan_percent_income,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,numeric__credit_score,categorical__person_education_High School,0.21768707482993194,0.21768707482993194,0.0,различается
+classification,baseline,5,numeric__person_age,categorical__person_education_Master,0.32,0.32,0.0,совпадает
+classification,baseline,8,numeric__person_emp_exp,numeric__loan_percent_income,0.16666666666666669,0.16666666666666669,0.0,различается
+classification,baseline,17,numeric__person_age,numeric__person_emp_exp,0.051903114186851236,0.051903114186851236,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,13,categorical__person_gender_female,categorical__person_gender_male,0.17389875082182774,0.17389875082182774,0.0,потомки переставлены
+classification,baseline,4,categorical__person_home_ownership_MORTGAGE,categorical__person_home_ownership_RENT,0.375,0.375,0.0,потомки переставлены
+classification,baseline,2,numeric__person_income,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,совпадает
+classification,baseline,17,numeric__person_income,numeric__person_emp_exp,0.06643598615916955,0.06643598615916955,0.0,различается
+classification,baseline,8,numeric__cb_person_cred_hist_length,categorical__person_education_High School,0.28125,0.28125,0.0,различается
+classification,baseline,3,numeric__person_income,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__person_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,9,numeric__person_income,categorical__person_home_ownership_RENT,0.3160493827160494,0.3160493827160494,0.0,потомки переставлены
+classification,baseline,62,numeric__person_age,numeric__loan_amnt,0.027711912113406494,0.027711912113406494,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,7,numeric__person_age,numeric__person_emp_exp,0.17006802721088426,0.17006802721088426,0.0,совпадает
+classification,baseline,6,numeric__person_income,categorical__person_education_Master,0.27777777777777785,0.27777777777777785,0.0,совпадает
+classification,baseline,9,numeric__loan_amnt,numeric__loan_percent_income,0.19753086419753085,0.19753086419753085,0.0,совпадает
+classification,baseline,8,numeric__person_emp_exp,categorical__person_home_ownership_RENT,0.26041666666666663,0.26041666666666663,0.0,потомки переставлены
+classification,baseline,23,numeric__person_emp_exp,numeric__loan_amnt,0.049664890874720785,0.049664890874720785,0.0,различается
+classification,baseline,2,numeric__person_income,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,12,numeric__person_age,numeric__credit_score,0.22499999999999995,0.22499999999999995,0.0,различается
+classification,baseline,13,numeric__person_age,numeric__cb_person_cred_hist_length,0.07988165680473372,0.07988165680473372,0.0,совпадает
+classification,baseline,11,numeric__person_income,numeric__credit_score,0.055096418732782364,0.055096418732782364,0.0,различается
+classification,baseline,21,numeric__loan_amnt,numeric__loan_percent_income,0.15467239527389898,0.15467239527389898,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,9,numeric__person_income,categorical__person_education_Bachelor,0.15123456790123452,0.15123456790123452,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_education_Associate,0.5,0.5,0.0,совпадает
+classification,baseline,10,numeric__person_age,numeric__loan_percent_income,0.18,0.18,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__person_emp_exp,0.11111111111111109,0.11111111111111109,0.0,различается
+classification,baseline,8,numeric__loan_amnt,numeric__loan_percent_income,0.09375,0.09375,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,потомки переставлены
+classification,baseline,7,numeric__loan_amnt,categorical__person_home_ownership_MORTGAGE,0.2755102040816326,0.2755102040816326,0.0,различается
+classification,baseline,3,numeric__loan_amnt,categorical__person_education_Associate,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,8,numeric__person_income,numeric__loan_percent_income,0.1607142857142857,0.1607142857142857,0.0,различается
+classification,baseline,6,numeric__person_age,numeric__person_income,0.25,0.25,0.0,совпадает
+classification,baseline,4,numeric__person_age,numeric__loan_amnt,0.375,0.375,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,14,numeric__person_age,numeric__person_emp_exp,0.13265306122448983,0.13265306122448983,0.0,совпадает
+classification,baseline,3,numeric__loan_amnt,categorical__person_education_Associate,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,16,numeric__person_age,numeric__person_emp_exp,0.275,0.275,0.0,совпадает
+classification,baseline,5,numeric__person_income,numeric__loan_percent_income,0.32,0.32,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__person_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,7,numeric__person_income,numeric__loan_amnt,0.21768707482993194,0.21768707482993194,0.0,различается
+classification,baseline,5,numeric__person_emp_exp,numeric__credit_score,0.21333333333333332,0.21333333333333332,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,4,numeric__person_income,numeric__loan_amnt,0.375,0.375,0.0,потомки переставлены
+classification,baseline,10,numeric__person_income,numeric__loan_percent_income,0.08000000000000007,0.08000000000000007,0.0,различается
+classification,baseline,4,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__person_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,60,numeric__loan_amnt,numeric__loan_percent_income,0.0069444444444444345,0.0069444444444444345,0.0,совпадает
+classification,baseline,6,numeric__person_age,numeric__loan_amnt,0.17777777777777773,0.17777777777777773,0.0,различается
+classification,baseline,78,numeric__loan_amnt,numeric__loan_percent_income,0.027628354551431526,0.027628354551431526,0.0,совпадает
+classification,baseline,20,numeric__loan_amnt,numeric__loan_percent_income,0.05921052631578947,0.05921052631578947,0.0,различается
+classification,baseline,8,numeric__person_income,categorical__person_gender_female,0.26041666666666663,0.26041666666666663,0.0,потомки переставлены
+classification,baseline,20,numeric__loan_amnt,numeric__loan_percent_income,0.07686274509803925,0.07686274509803925,0.0,совпадает
+classification,baseline,17,numeric__loan_amnt,numeric__loan_percent_income,0.06643598615916955,0.06643598615916955,0.0,совпадает
+classification,baseline,3,numeric__person_income,categorical__person_gender_male,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,6,numeric__person_age,categorical__person_education_Associate,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,17,numeric__person_income,numeric__person_emp_exp,0.10298236941835558,0.10298236941835556,1.3877787807814457e-17,различается
+classification,baseline,6,numeric__person_age,numeric__loan_percent_income,0.17777777777777773,0.17777777777777773,0.0,потомки переставлены
+classification,baseline,5,numeric__person_income,numeric__person_emp_exp,0.12000000000000002,0.12000000000000002,0.0,различается
+classification,baseline,3,numeric__person_emp_exp,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,93,numeric__loan_amnt,numeric__loan_percent_income,0.018435457956072272,0.018435457956072272,0.0,совпадает
+classification,baseline,12,numeric__loan_amnt,numeric__loan_percent_income,0.1262626262626263,0.1262626262626263,0.0,совпадает
+classification,baseline,3,numeric__person_age,categorical__loan_intent_DEBTCONSOLIDATION,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,19,numeric__loan_amnt,numeric__loan_percent_income,0.11015153984031291,0.11015153984031291,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__loan_percent_income,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,5,numeric__cb_person_cred_hist_length,categorical__person_gender_female,0.21333333333333332,0.21333333333333332,0.0,различается
+classification,baseline,3,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,15,numeric__person_emp_exp,numeric__credit_score,0.05777777777777781,0.05777777777777781,0.0,различается
+classification,baseline,37,numeric__loan_amnt,numeric__loan_percent_income,0.09161384575508377,0.09161384575508377,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__loan_percent_income,0.32,0.32,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__cb_person_cred_hist_length,0.48,0.48,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_amnt,0.5,0.5,0.0,совпадает
+classification,baseline,13,numeric__cb_person_cred_hist_length,categorical__person_education_High School,0.03944773175542411,0.03944773175542411,0.0,различается
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,совпадает
+classification,baseline,11,numeric__loan_amnt,numeric__loan_percent_income,0.2350780532598714,0.2350780532598714,0.0,совпадает
+classification,baseline,2,numeric__person_income,numeric__credit_score,0.5,0.5,0.0,потомки переставлены
+classification,baseline,6,numeric__person_age,numeric__credit_score,0.27777777777777785,0.27777777777777785,0.0,совпадает
+classification,baseline,55,numeric__person_age,numeric__person_emp_exp,0.05393291200777836,0.05393291200777836,0.0,совпадает
+classification,baseline,4,numeric__person_income,categorical__person_education_Bachelor,0.375,0.375,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_age,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,37,numeric__loan_amnt,numeric__loan_percent_income,0.05684699007433505,0.05684699007433505,0.0,совпадает
+classification,baseline,31,numeric__loan_amnt,numeric__loan_percent_income,0.08513858669946077,0.08513858669946077,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,10,numeric__person_emp_exp,numeric__loan_amnt,0.14222222222222225,0.14222222222222225,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__person_gender_male,0.5,0.5,0.0,потомки переставлены
+classification,baseline,43,numeric__person_age,numeric__person_emp_exp,0.03917175307115817,0.03917175307115817,0.0,совпадает
+classification,baseline,4,categorical__person_education_Associate,categorical__loan_intent_MEDICAL,0.375,0.375,0.0,потомки переставлены
+classification,baseline,8,categorical__person_gender_female,categorical__person_gender_male,0.20833333333333334,0.20833333333333334,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,categorical__loan_intent_PERSONAL,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,4,numeric__person_age,numeric__person_emp_exp,0.375,0.375,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__cb_person_cred_hist_length,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,2,numeric__person_age,categorical__loan_intent_MEDICAL,0.5,0.5,0.0,потомки переставлены
+classification,baseline,6,numeric__credit_score,categorical__person_education_Bachelor,0.2222222222222222,0.2222222222222222,0.0,различается
+classification,baseline,15,numeric__loan_percent_income,numeric__credit_score,0.11076923076923079,0.11076923076923079,0.0,различается
+classification,baseline,2,numeric__person_age,numeric__cb_person_cred_hist_length,0.5,0.5,0.0,потомки переставлены
+classification,baseline,42,numeric__person_age,numeric__person_emp_exp,0.026574857585310547,0.026574857585310547,0.0,различается
+classification,baseline,93,categorical__person_gender_female,categorical__person_gender_male,0.016505452697116226,0.016505452697116226,0.0,потомки переставлены
+classification,baseline,5,numeric__person_age,numeric__loan_amnt,0.21333333333333332,0.21333333333333332,0.0,различается
+classification,baseline,27,numeric__person_income,categorical__loan_intent_PERSONAL,0.02194787379972571,0.02194787379972571,0.0,различается
+classification,baseline,3,numeric__loan_amnt,numeric__credit_score,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__loan_amnt,0.21333333333333332,0.21333333333333332,0.0,различается
+classification,baseline,12,numeric__loan_amnt,numeric__loan_percent_income,0.1262626262626263,0.1262626262626263,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__credit_score,0.5,0.5,0.0,потомки переставлены
+classification,baseline,3,numeric__person_income,categorical__loan_intent_PERSONAL,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,13,numeric__person_age,numeric__cb_person_cred_hist_length,0.09861932938856008,0.09861932938856008,0.0,совпадает
+classification,baseline,12,categorical__person_home_ownership_MORTGAGE,categorical__person_home_ownership_RENT,0.1262626262626263,0.1262626262626263,0.0,потомки переставлены
+classification,baseline,11,numeric__person_income,numeric__loan_percent_income,0.04407713498622592,0.04407713498622592,0.0,различается
+classification,baseline,3,numeric__person_income,categorical__person_education_Associate,0.4444444444444444,0.4444444444444444,0.0,потомки переставлены
+classification,baseline,3,numeric__person_age,numeric__person_emp_exp,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,3,numeric__person_income,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,25,numeric__loan_amnt,numeric__loan_percent_income,0.03680000000000007,0.03680000000000007,0.0,совпадает
+classification,baseline,5,numeric__person_income,numeric__credit_score,0.21333333333333332,0.21333333333333332,0.0,различается
+classification,baseline,32,numeric__person_income,numeric__loan_percent_income,0.03629032258064513,0.03629032258064513,0.0,различается
+classification,baseline,3,numeric__person_age,categorical__loan_intent_PERSONAL,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,baseline,5,numeric__person_age,numeric__person_emp_exp,0.32,0.32,0.0,совпадает
+classification,baseline,13,numeric__loan_amnt,numeric__loan_percent_income,0.11932938856015778,0.11932938856015778,0.0,совпадает
+classification,baseline,15,numeric__person_age,numeric__cb_person_cred_hist_length,0.024444444444444477,0.024444444444444477,0.0,различается
+classification,baseline,7,numeric__credit_score,categorical__loan_intent_VENTURE,0.2448979591836735,0.2448979591836735,0.0,потомки переставлены
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,совпадает
+classification,baseline,13,numeric__loan_amnt,numeric__credit_score,0.18934911242603553,0.18934911242603553,0.0,различается
+classification,baseline,7,numeric__credit_score,categorical__person_education_Bachelor,0.2448979591836735,0.2448979591836735,0.0,потомки переставлены
+classification,baseline,11,numeric__person_age,numeric__loan_amnt,0.11570247933884295,0.11570247933884295,0.0,различается
+classification,baseline,7,numeric__person_age,categorical__person_gender_female,0.17006802721088426,0.17006802721088426,0.0,потомки переставлены
+classification,baseline,6,numeric__person_age,numeric__person_income,0.055555555555555615,0.055555555555555615,0.0,различается
+classification,baseline,10,numeric__person_income,categorical__loan_intent_EDUCATION,0.18000000000000008,0.18000000000000008,0.0,потомки переставлены
+classification,baseline,23,numeric__person_age,numeric__cb_person_cred_hist_length,0.05567967004639971,0.05567967004639971,0.0,различается
+classification,baseline,5,numeric__person_income,numeric__loan_amnt,0.48,0.48,0.0,совпадает
+classification,baseline,2,numeric__person_age,numeric__loan_percent_income,0.5,0.5,0.0,потомки переставлены
+classification,baseline,18,numeric__person_income,numeric__loan_amnt,0.1304012345679012,0.1304012345679012,0.0,совпадает
+classification,baseline,12,numeric__credit_score,categorical__loan_intent_DEBTCONSOLIDATION,0.10227272727272729,0.10227272727272729,0.0,различается
+classification,baseline,3,numeric__person_age,numeric__loan_amnt,0.4444444444444444,0.4444444444444444,0.0,совпадает
+classification,improved,36000,categorical__previous_loan_defaults_on_file_No,categorical__previous_loan_defaults_on_file_Yes,0.1016943725782124,0.1016943725782124,0.0,потомки переставлены
+classification,improved,126,numeric__person_income,numeric__loan_amnt,0.04728057540276773,0.04728057540276773,0.0,совпадает
+classification,improved,64,numeric__cb_person_cred_hist_length,numeric__credit_score,0.014923650568181762,0.014923650568181762,0.0,различается
+classification,improved,120,categorical__person_gender_female,categorical__person_gender_male,0.013952362996480616,0.013952362996480616,0.0,потомки переставлены
+classification,improved,55,numeric__person_emp_exp,numeric__loan_amnt,0.001157024793388411,0.001157024793388411,0.0,различается
+classification,improved,40,numeric__person_income,numeric__credit_score,0.011249999999999982,0.011249999999999982,0.0,различается
+classification,improved,77,numeric__person_income,numeric__loan_amnt,0.0159591058292357,0.0159591058292357,0.0,различается
+classification,improved,42,categorical__person_gender_female,categorical__person_gender_male,0.028344671201814043,0.028344671201814043,0.0,потомки переставлены
+classification,improved,50,numeric__credit_score,categorical__loan_intent_EDUCATION,0.008533333333333316,0.008533333333333316,0.0,различается
+classification,improved,43,numeric__person_emp_exp,numeric__credit_score,0.027427281491758194,0.027427281491758194,0.0,различается
+classification,improved,78,categorical__person_gender_female,categorical__person_gender_male,0.02410694718387031,0.02410694718387031,0.0,потомки переставлены
+classification,improved,100,numeric__person_age,categorical__person_education_Master,0.005624593128390636,0.005624593128390636,0.0,различается
+classification,improved,56,categorical__person_gender_female,categorical__person_gender_male,0.0036601597160603105,0.0036601597160603105,0.0,потомки переставлены
+classification,improved,42,numeric__person_income,numeric__loan_amnt,0.001247165532879772,0.001247165532879772,0.0,различается
+classification,improved,47,numeric__person_income,numeric__loan_amnt,0.0012222725215029857,0.0012222725215029857,0.0,различается
+classification,improved,98,numeric__person_age,numeric__credit_score,0.001979808882449274,0.001979808882449274,0.0,различается
+classification,improved,45,numeric__loan_amnt,numeric__credit_score,0.015873015873015896,0.015873015873015855,4.163336342344337e-17,различается
+classification,improved,97,numeric__person_age,numeric__cb_person_cred_hist_length,0.00802858790589415,0.00802858790589415,0.0,различается
+classification,improved,42,numeric__person_income,numeric__credit_score,0.0014842300556585219,0.0014842300556585219,0.0,различается
+classification,improved,91,numeric__loan_amnt,numeric__loan_percent_income,0.027874108965431507,0.027874108965431507,0.0,совпадает
+classification,improved,73,numeric__loan_amnt,numeric__loan_percent_income,0.027166766393921443,0.027166766393921443,0.0,совпадает
+classification,improved,45,categorical__person_gender_female,categorical__person_gender_male,0.010158730158730202,0.010158730158730202,0.0,потомки переставлены
+classification,improved,59,numeric__person_age,numeric__person_income,0.02153890349811062,0.02153890349811062,0.0,различается
+classification,improved,69,numeric__loan_amnt,numeric__cb_person_cred_hist_length,0.0484260345780546,0.0484260345780546,0.0,различается
+classification,improved,48,numeric__person_income,numeric__loan_percent_income,0.013120039682539756,0.013120039682539756,0.0,потомки переставлены
+classification,improved,49,numeric__person_income,numeric__loan_amnt,0.001207830070803905,0.001207830070803905,0.0,различается
+classification,improved,47,categorical__person_gender_female,categorical__person_gender_male,0.08544631767809678,0.08544631767809678,0.0,потомки переставлены
+classification,improved,43,numeric__person_income,numeric__credit_score,0.0015895783854962728,0.0015895783854962728,0.0,различается
+classification,improved,50,numeric__person_age,numeric__cb_person_cred_hist_length,0.037963875205254495,0.037963875205254495,0.0,совпадает
+classification,improved,63,categorical__person_gender_female,categorical__person_gender_male,0.011264684899992706,0.011264684899992706,0.0,потомки переставлены
+classification,improved,41,numeric__person_income,numeric__loan_amnt,0.0012492563950030513,0.0012492563950030513,0.0,различается
+classification,improved,40,numeric__person_income,numeric__credit_score,0.004999999999999982,0.004999999999999982,0.0,различается
+classification,improved,42,numeric__person_age,numeric__credit_score,0.004988662131519257,0.004988662131519257,0.0,различается
+classification,improved,106,numeric__person_age,numeric__cb_person_cred_hist_length,0.001803174182651995,0.001803174182651995,0.0,различается
+classification,improved,61,categorical__person_gender_female,categorical__person_gender_male,0.02476441469948252,0.02476441469948252,0.0,потомки переставлены
+classification,improved,51,categorical__person_gender_female,categorical__person_gender_male,0.01986932880569112,0.01986932880569112,0.0,потомки переставлены
+classification,improved,40,numeric__person_income,numeric__credit_score,0.0012500000000000178,0.0012500000000000178,0.0,различается
+classification,improved,43,numeric__loan_amnt,numeric__loan_percent_income,0.008428564404767795,0.008428564404767795,0.0,совпадает
+classification,improved,40,numeric__person_age,numeric__person_income,0.0,0.0,0.0,различается
+classification,improved,43,numeric__person_income,numeric__loan_percent_income,0.015049262821266438,0.015049262821266438,0.0,различается
+classification,improved,42,numeric__credit_score,categorical__person_education_Associate,0.010204081632653026,0.010204081632653026,0.0,различается
+classification,improved,40,numeric__person_income,categorical__loan_intent_MEDICAL,0.011249999999999982,0.011249999999999982,0.0,различается
+regression,baseline,6,numeric__C,numeric__Fe,13.347222222222323,13.347222222222323,0.0,потомки переставлены
+regression,baseline,4,numeric__Mn,numeric__C,42.25,42.25,0.0,потомки переставлены
+regression,baseline,16,numeric__C,numeric__Fe,80.76963141025703,80.7696314102568,2.2737367544323206e-13,потомки переставлены
+regression,baseline,52,numeric__Fe,numeric__Mn,8.953905325443394,8.953905325443394,0.0,потомки переставлены
+regression,baseline,50,numeric__Mn,numeric__C,0.20072624113337953,0.20072624113294296,4.365674488582272e-13,потомки переставлены
+regression,baseline,38,numeric__Fe,numeric__Mn,139.25619970980196,139.2561997098015,4.547473508864641e-13,потомки переставлены
+regression,baseline,4,numeric__Mn,numeric__Cu,42.1875,42.1875,0.0,потомки переставлены
+regression,baseline,3,numeric__Mn,numeric__P,12.5,12.5,0.0,совпадает
+regression,baseline,12,numeric__Fe,numeric__Cr,428.75,428.75,0.0,потомки переставлены
+regression,baseline,5,numeric__Ti,numeric__Si,522.6666666666667,522.6666666666667,0.0,совпадает
+regression,baseline,9,numeric__C,numeric__Fe,88.88888888888889,88.88888888888889,0.0,потомки переставлены
+regression,baseline,6,numeric__Ni,numeric__Si,13.888888888888886,13.888888888888886,0.0,потомки переставлены
+regression,baseline,11,numeric__Ni,numeric__Ni,39.322609208971365,39.32260920897269,1.3287149158713873e-12,различается
+regression,baseline,8,numeric__Mn,numeric__Cr,535.9375,535.9375,0.0,потомки переставлены
+regression,baseline,6,numeric__Fe,numeric__Fe,0.0,0.0,0.0,различается
+regression,baseline,33,numeric__S,numeric__Mn,8270.760199396564,8270.760199396564,0.0,потомки переставлены
+regression,baseline,28,numeric__Ni,numeric__Mo,2158.167091836733,2158.167091836733,0.0,совпадает
+regression,baseline,16,numeric__Mn,numeric__Si,0.0,0.0,0.0,совпадает
+regression,baseline,5,numeric__Al,numeric__Ni,400.0,400.0,0.0,совпадает
+regression,baseline,4,numeric__Fe,numeric__Si,75.0,75.0,0.0,потомки переставлены
+regression,baseline,84,numeric__Cu,numeric__P,112.66687327541322,112.66687327541322,0.0,совпадает
+regression,baseline,83,numeric__Fe,numeric__Mn,58.315246462000744,58.315246462000744,0.0,потомки переставлены
+regression,baseline,4,numeric__Mn,numeric__C,90.25,90.25,0.0,потомки переставлены
+regression,baseline,55,numeric__Ni,numeric__Cr,2206.465726786581,2206.465726786581,0.0,совпадает
+regression,baseline,4,numeric__Ni,numeric__Cr,25.0,25.0,0.0,совпадает
+regression,baseline,4,numeric__N,numeric__Fe,306.25,306.25,0.0,потомки переставлены
+regression,baseline,20,numeric__Mn,numeric__S,858.9506578947367,858.9506578947367,0.0,потомки переставлены
+regression,baseline,11,numeric__Fe,numeric__Mn,169.758953168044,169.758953168044,0.0,совпадает
+regression,baseline,4,numeric__Si,numeric__Nb,88.02083333333334,88.02083333333334,0.0,совпадает
+regression,baseline,3,numeric__Mn,numeric__C,34.72222222222221,34.72222222222221,0.0,совпадает
+regression,baseline,4,numeric__Fe,numeric__Si,918.75,918.75,0.0,различается
+regression,baseline,3,numeric__Fe,numeric__C,312.5,312.5,0.0,потомки переставлены
+regression,baseline,2,numeric__Cu,numeric__Cr,306.25,306.25,0.0,совпадает
+regression,baseline,9,numeric__N,numeric__Fe,333.68055555555554,333.68055555555554,0.0,совпадает
+regression,baseline,6,numeric__Cu,numeric__Cr,6.250000000000209,6.250000000000209,0.0,совпадает
+regression,baseline,2,numeric__Fe,numeric__Si,225.0,225.0,0.0,потомки переставлены
+regression,baseline,6,numeric__S,numeric__Fe,34.02777777777779,34.02777777777779,0.0,потомки переставлены
+regression,baseline,32,numeric__Fe,numeric__Si,704.0948275862067,704.0948275862067,0.0,потомки переставлены
+regression,baseline,7,numeric__C,numeric__Fe,40.0,40.0,0.0,совпадает
+regression,baseline,5,numeric__S,numeric__P,0.25,0.25,0.0,потомки переставлены
+regression,baseline,19,numeric__Fe,numeric__Mn,584.4908323440177,584.4908323440177,0.0,потомки переставлены
+regression,baseline,6,numeric__Mn,numeric__Fe,7.579122514774402e-14,7.579122514774402e-14,0.0,потомки переставлены
+regression,baseline,11,numeric__Fe,numeric__Mn,290.185950413223,290.185950413223,0.0,потомки переставлены
+regression,baseline,8,numeric__Mn,numeric__Si,33.75,33.75,0.0,совпадает
+regression,baseline,5,numeric__Fe,numeric__C,16.0,16.0,0.0,потомки переставлены
+regression,baseline,24,numeric__Fe,numeric__Ni,4752.734375,4752.734375,0.0,потомки переставлены
+regression,baseline,7,numeric__Mn,numeric__Si,7.346938775510198,7.346938775510198,0.0,различается
+regression,baseline,6,numeric__Fe,numeric__C,5.555555555555543,5.555555555555543,0.0,различается
+regression,baseline,5,numeric__Mn,numeric__Cr,306.25,306.25,0.0,совпадает
+regression,baseline,2,numeric__Mn,numeric__Fe,6.25,6.25,0.0,совпадает
+regression,baseline,80,numeric__Al,numeric__Fe,649.4672488132913,649.4672488132913,0.0,потомки переставлены
+regression,baseline,18,numeric__Fe,numeric__C,151.67013888888889,151.67013888888889,0.0,потомки переставлены
+regression,baseline,4,numeric__Mn,numeric__C,14.0625,14.0625,0.0,потомки переставлены
+regression,baseline,25,numeric__C,numeric__Fe,36.8310256410265,36.8310256410265,0.0,потомки переставлены
+regression,baseline,14,numeric__S,numeric__Fe,32.85884353741442,32.85884353741442,0.0,потомки переставлены
+regression,baseline,8,numeric__Fe,numeric__Mn,0.5208333333330302,0.5208333333330302,0.0,потомки переставлены
+regression,baseline,4,numeric__S,numeric__P,39.0625,39.0625,0.0,совпадает
+regression,baseline,23,numeric__Mn,numeric__S,328.5984337024034,328.5984337024034,0.0,потомки переставлены
+regression,baseline,14,numeric__Fe,numeric__Mn,71.74744897959161,71.74744897959161,0.0,потомки переставлены
+regression,baseline,983,numeric__Mn,numeric__Ti,16562.790961489598,16562.790961489594,3.637978807091713e-12,потомки переставлены
+regression,baseline,9,numeric__Fe,numeric__Mn,253.3474426807759,253.3474426807759,0.0,потомки переставлены
+regression,baseline,5,numeric__P,numeric__C,151.29000000000002,151.29000000000002,0.0,совпадает
+regression,baseline,4,numeric__Ti,numeric__Mn,35.02083333333333,35.02083333333333,0.0,потомки переставлены
+regression,baseline,3,numeric__Mn,numeric__C,14.222222222222223,14.222222222222223,0.0,совпадает
+regression,baseline,2,numeric__Mn,numeric__Fe,1056.25,1056.25,0.0,потомки переставлены
+regression,baseline,50,numeric__Mo,numeric__Mn,4541.913693240092,4541.913693240092,0.0,потомки переставлены
+regression,baseline,39,numeric__Fe,numeric__P,1043.4747915152782,1043.4747915152782,0.0,потомки переставлены
+regression,baseline,10,numeric__Mn,numeric__C,676.0,676.0,0.0,потомки переставлены
+regression,baseline,352,numeric__Mn,numeric__C,2242.361506096881,2242.361506096881,0.0,потомки переставлены
+regression,baseline,2,numeric__Mn,numeric__P,1225.0,1225.0,0.0,совпадает
+regression,baseline,116,numeric__Fe,numeric__Mo,481.3128685787689,481.3128685787689,0.0,совпадает
+regression,baseline,44,numeric__Fe,numeric__Si,804.5856526494925,804.5856526494925,0.0,совпадает
+regression,baseline,27,numeric__C,numeric__Mo,171.94809941520174,171.94809941520174,0.0,потомки переставлены
+regression,baseline,72,numeric__Mn,numeric__Si,396.6694282001311,396.6694282001311,0.0,совпадает
+regression,baseline,27,numeric__Mn,numeric__C,78.0051981806367,78.0051981806367,0.0,потомки переставлены
+regression,baseline,22,numeric__Fe,numeric__Ni,2949.352731864095,2949.352731864095,0.0,потомки переставлены
+regression,baseline,18,numeric__S,numeric__C,195.58024691357988,195.58024691357988,0.0,совпадает
+regression,baseline,176,numeric__Cr,numeric__Fe,2560.537411452176,2560.537411452176,0.0,потомки переставлены
+regression,baseline,168,numeric__Cr,numeric__Fe,1185.4929598710733,1185.4929598710733,0.0,потомки переставлены
+regression,baseline,167,numeric__Si,numeric__C,87.39664289229243,87.39664289229243,0.0,потомки переставлены
+regression,baseline,73,numeric__Cu,numeric__S,1.9276078480283079,1.9276078480283079,0.0,потомки переставлены
+regression,baseline,57,numeric__Ni,numeric__Fe,0.5176977531539211,0.5176977531559634,2.042366276100438e-12,потомки переставлены
+regression,baseline,37,numeric__C,numeric__Fe,11757.856723768224,11757.856723768224,0.0,потомки переставлены
+regression,baseline,12,numeric__Fe,numeric__B,646.0069444444429,646.0069444444429,0.0,потомки переставлены
+regression,baseline,8,numeric__Al,numeric__Nb,2460.9375,2460.9375,0.0,совпадает
+regression,baseline,5,numeric__S,numeric__Mo,441.0,441.0,0.0,совпадает
+regression,baseline,4,numeric__Fe,numeric__Mo,0.0,0.0,0.0,потомки переставлены
+regression,baseline,4,numeric__Mn,numeric__Cu,88.02083333333394,88.02083333333394,0.0,потомки переставлены
+regression,baseline,10,numeric__Mn,numeric__P,3854.2976190476193,3854.2976190476193,0.0,совпадает
+regression,baseline,3,numeric__Cu,numeric__Fe,1605.5555555555554,1605.5555555555554,0.0,потомки переставлены
+regression,baseline,10,numeric__Al,numeric__Cr,525.0,525.0,0.0,совпадает
+regression,baseline,7,numeric__Fe,numeric__P,133.33333333333334,133.33333333333334,0.0,потомки переставлены
+regression,baseline,64,numeric__Cu,numeric__Cr,258.9844577595286,258.9844577595286,0.0,совпадает
+regression,baseline,59,numeric__Mn,numeric__S,220.28727872490535,220.28727872490535,0.0,потомки переставлены
+regression,baseline,58,numeric__Mn,numeric__Cr,7.402315065035886,7.402315065037203,1.3171685964152857e-12,потомки переставлены
+regression,baseline,55,numeric__Cr,numeric__Mo,0.21179063361222772,0.21179063361222772,0.0,потомки переставлены
+regression,baseline,54,numeric__Fe,numeric__Ni,-2.1558392930913853e-12,-2.1558392930913853e-12,0.0,потомки переставлены
+regression,baseline,147,numeric__Cr,numeric__B,2016.6810331438496,2016.6810331438496,0.0,совпадает
+regression,baseline,29,numeric__Ni,numeric__Cr,4.594667520390117,4.594667520390117,0.0,потомки переставлены
+regression,baseline,63,numeric__Fe,numeric__Ni,1.103400236213698,1.103400236213698,0.0,потомки переставлены
+regression,baseline,206,numeric__Ni,numeric__Cr,823.3545214305993,823.3545214305993,0.0,потомки переставлены
+regression,baseline,58,numeric__C,numeric__Fe,-1.6057285769232388e-11,-1.6057285769232388e-11,0.0,потомки переставлены
+regression,baseline,19,numeric__S,numeric__C,2555.4978454909287,2555.4978454909287,0.0,совпадает
+regression,baseline,94,numeric__Mn,numeric__C,87.2678490590324,87.2678490590324,0.0,совпадает
+regression,baseline,56,numeric__Ni,numeric__Fe,64.10217276566878,64.10217276566878,0.0,потомки переставлены
+regression,improved,613,processing__quenched,processing__tempered,3290.825650476299,3290.825650476299,0.0,совпадает
+regression,improved,28,numeric__Mn,numeric__Fe,1128.8578887695423,1128.8578887695423,0.0,потомки переставлены
+regression,improved,19,numeric__C,numeric__Fe,313.85123994196005,313.8512399419598,2.2737367544323206e-13,потомки переставлены
+regression,improved,7,numeric__Fe,numeric__C,0.5510204081635622,0.5510204081635622,0.0,потомки переставлены
+regression,improved,9,numeric__Fe,numeric__C,188.7709876543215,188.7709876543215,0.0,потомки переставлены
+regression,improved,64,numeric__Mn,numeric__S,7396.658879206729,7396.658879206729,0.0,совпадает
+regression,improved,24,numeric__Mn,numeric__Fe,958.4184027777779,958.4184027777779,0.0,совпадает
+regression,improved,26,numeric__Fe,numeric__C,279.9186390532545,279.9186390532545,0.0,потомки переставлены
+regression,improved,10,numeric__Fe,numeric__C,29.160000000000036,29.160000000000036,0.0,потомки переставлены
+regression,improved,14,numeric__Fe,numeric__Mn,992.7575757575758,992.7575757575754,3.410605131648481e-13,потомки переставлены
+regression,improved,19,numeric__Mn,numeric__Fe,98.83853493382573,98.83853493382576,2.842170943040401e-14,потомки переставлены
+regression,improved,10,numeric__Fe,numeric__C,38.440000000000055,38.440000000000055,0.0,потомки переставлены
+regression,improved,7,numeric__Ni,numeric__Fe,17.006802721088402,17.006802721088402,0.0,потомки переставлены
+regression,improved,8,numeric__Cu,numeric__S,0.0,0.0,0.0,совпадает
+regression,improved,12,numeric__Ni,numeric__Cr,6860.0,6860.0,0.0,совпадает
+regression,improved,7,numeric__Fe,numeric__N,408.33333333333337,408.33333333333337,0.0,различается
+regression,improved,983,numeric__Mn,numeric__Ti,16562.790961489598,16562.790961489594,3.637978807091713e-12,потомки переставлены
+regression,improved,26,numeric__Fe,numeric__Mo,615.9877430262097,615.9877430262097,0.0,совпадает
+regression,improved,12,numeric__C,numeric__Fe,0.0,0.0,0.0,потомки переставлены
+regression,improved,22,numeric__Fe,numeric__Mn,759.375,759.375,0.0,потомки переставлены
+regression,improved,16,numeric__Fe,numeric__C,0.0,0.0,0.0,потомки переставлены
+regression,improved,48,numeric__Mn,numeric__Si,27.56249999999879,27.56249999999879,0.0,совпадает
+regression,improved,12,numeric__Fe,numeric__Mn,0.0,0.0,0.0,потомки переставлены
+regression,improved,95,numeric__Si,processing__carburized,1184.4955483669316,1184.4955483669316,0.0,совпадает
+regression,improved,34,numeric__Mn,numeric__Fe,-3.423980053733377e-12,-3.423980053733377e-12,0.0,потомки переставлены
+regression,improved,61,numeric__Ni,numeric__Mo,14.488109758195323,14.488109758195323,0.0,совпадает
+regression,improved,16,numeric__Ni,numeric__C,0.0,0.0,0.0,потомки переставлены
+regression,improved,24,numeric__Ni,numeric__Fe,3225.2934027777787,3225.2934027777787,0.0,совпадает
+regression,improved,12,numeric__Ni,numeric__Fe,0.0,0.0,0.0,потомки переставлены
+regression,improved,40,numeric__Fe,numeric__Cr,663.0625,663.0625,0.0,потомки переставлены
+regression,improved,32,numeric__Mn,numeric__Mo,45.5625,45.5625,0.0,совпадает
+regression,improved,16,numeric__Ni,numeric__C,0.0,0.0,0.0,потомки переставлены
+regression,improved,34,numeric__Ni,numeric__Fe,848.9344657649121,848.9344657649156,3.410605131648481e-12,потомки переставлены
+regression,improved,22,numeric__Fe,numeric__Mo,273.15348288075023,273.15348288075023,0.0,совпадает
+regression,improved,40,numeric__Mn,processing__quenched,561.6900000000023,561.6900000000023,0.0,потомки переставлены
+regression,improved,191,numeric__Ni,numeric__Mn,4220.050322594677,4220.050322594677,0.0,потомки переставлены
+regression,improved,63,numeric__Cr,numeric__Ni,2928.151053013805,2928.151053013805,0.0,потомки переставлены
+regression,improved,51,numeric__Fe,numeric__Mo,711.1059976931862,711.1059976931862,0.0,совпадает
+regression,improved,45,numeric__Mn,numeric__C,7.761021455128988e-12,5.174014303419325e-12,2.5870071517096622e-12,различается
+regression,improved,12,numeric__C,numeric__Fe,0.0,0.0,0.0,потомки переставлены
+regression,improved,115,numeric__Ni,numeric__Cr,893.0806427221198,893.0806427221179,1.9326762412674725e-12,потомки переставлены
+regression,improved,36,numeric__Fe,numeric__S,351.1250000000065,351.1250000000081,1.5916157281026244e-12,потомки переставлены
+regression,improved,9,numeric__Mn,numeric__Ni,7.469135802468776,7.469135802468776,0.0,потомки переставлены
+regression,improved,8,numeric__Mn,numeric__Si,18.984375,18.984375,0.0,потомки переставлены
+regression,improved,70,processing__annealed,processing__normalized,6361.959194772248,6361.959194772248,0.0,потомки переставлены
+regression,improved,13,numeric__Mn,numeric__C,845.6607495069032,845.6607495069032,0.0,совпадает
+regression,improved,41,numeric__Mn,numeric__Fe,120.36713494714662,120.36713494714662,0.0,совпадает
+regression,improved,28,numeric__C,numeric__Mn,5.625,5.625,0.0,потомки переставлены
+regression,improved,13,numeric__Mn,numeric__Fe,49.763313609467545,49.763313609467545,0.0,потомки переставлены
+regression,improved,8,numeric__Fe,numeric__Cr,0.0,0.0,0.0,потомки переставлены
+regression,improved,161,processing__carburized,processing__quenched,8427.702310161625,8427.702310161625,0.0,совпадает
+regression,improved,8,numeric__Mn,numeric__Fe,0.0,0.0,0.0,потомки переставлены
+regression,improved,7,numeric__S,numeric__Si,127.68027210884358,127.68027210884358,0.0,потомки переставлены
+regression,improved,6,numeric__Cu,numeric__Mo,711.1111111111113,711.1111111111113,0.0,потомки переставлены
+regression,improved,11,numeric__P,numeric__S,466.36629279811115,466.36629279811115,0.0,потомки переставлены

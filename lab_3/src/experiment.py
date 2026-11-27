@@ -5,7 +5,8 @@ from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeClassifier, DecisionTreeRegressor
-from lab_1.src.experiment import CATEGORICAL, SEED, TaskFeatures, evaluate
+from lab_1.src.experiment import CATEGORICAL, LOAN_ENGINEERED, SEED, TaskFeatures, evaluate
+from lab_1.src.experiment import make_pipeline as steel_pipeline
 from lab_2.src.experiment import load_tasks
 
 
@@ -15,13 +16,17 @@ def sklearn_model(task, **params):
 
 
 def make_pipeline(X, task, mode="raw", estimator=None):
-    if mode not in ("raw", "scaled", "log", "engineered"):
+    steel = task == "regression"
+    modes = ("raw", "scaled", "raw_processing") if steel else ("raw", "scaled", "log", "engineered")
+    if mode not in modes:
         raise ValueError(f"Неизвестное представление {mode}")
+    model = sklearn_model(task) if estimator is None else estimator
+    if steel:
+        return steel_pipeline(X, task, mode, model)
     categorical = [column for column in CATEGORICAL if column in X]
     numeric = [column for column in X if column not in categorical]
     if mode == "engineered":
-        numeric += (["employment_age_ratio", "credit_history_age_ratio"] if task == "classification"
-                    else ["binder", "water_binder_ratio", "aggregate_binder_ratio"])
+        numeric += LOAN_ENGINEERED
     steps = [("impute", SimpleImputer(strategy="median"))]
     if mode == "scaled":
         steps.append(("scale", StandardScaler()))
@@ -34,5 +39,5 @@ def make_pipeline(X, task, mode="raw", estimator=None):
     return Pipeline([
         ("features", TaskFeatures(task, mode)),
         ("preprocess", ColumnTransformer(transforms, sparse_threshold=0)),
-        ("model", sklearn_model(task) if estimator is None else estimator),
+        ("model", model),
     ])

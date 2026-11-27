@@ -82,7 +82,8 @@ def test_common_data_protocol():
     tasks = load_tasks(Path(__file__).resolve().parents[2])
     assert len(tasks["classification"]["X_train"]) == 36000
     assert len(tasks["classification"]["X_test"]) == 9000
-    assert len(tasks["regression"]["X_train"]) == 799
-    assert len(tasks["regression"]["X_test"]) == 206
-    # Полнота, контрольные суммы и непересечение рецептур проверяются в load_tasks.
+    regression = tasks["regression"]
+    assert (len(regression["X_train"]), len(regression["X_test"])) == (1596, 347)
+    assert regression["y_train"].name == "yield_strength"
+    # Полнота, контрольные суммы и непересечение групп проверяются в load_tasks.
     assert all(len(task["cv"]) == 3 for task in tasks.values())

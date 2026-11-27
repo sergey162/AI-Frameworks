@@ -1,0 +1,18 @@
+task,experiment,delta
+classification,H1 · масштаб,0.0
+classification,H2 · log дохода,0.0
+classification,H3 · отношения после log,0.0003831407899896888
+classification,H4 · η=0.15 − 0.05,0.0659356097750421
+classification,H5 · depth=3 − 2,0.02500465754042992
+classification,H7 · subsample=0.7 − 1,0.0033626781624559814
+classification,H6 · leaf=5 − 1,-0.00021570564768236267
+classification,H6 · leaf=15 − 1,-0.0004631759090329979
+classification,Выбранный вариант − baseline,0.035921619465892896
+regression,H1 · масштаб,-0.26844255311269194
+regression,H3 · обработка стали,37.189854376317314
+regression,H4 · η=0.15 − 0.05,7.273760635522055
+regression,H5 · depth=3 − 2,3.0215785915790985
+regression,H7 · subsample=0.7 − 1,0.9023735235970359
+regression,H6 · leaf=3 − 1,0.8007292904268866
+regression,H6 · leaf=10 − 1,2.282201489998556
+regression,Выбранный вариант − baseline,37.189854376317314

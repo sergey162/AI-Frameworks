@@ -1,0 +1,38 @@
+{
+  "classification": {
+    "mode": "engineered",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.15,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "subsample": 1.0
+    },
+    "cv_score": 0.7646453658779278,
+    "cv_std": 0.00884947874764953,
+    "folds": [
+      0.7521331945889699,
+      0.7706688824262568,
+      0.7711340206185567
+    ],
+    "source": "trajectory"
+  },
+  "regression": {
+    "mode": "raw_processing",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "min_samples_leaf": 1,
+      "subsample": 1.0
+    },
+    "cv_score": -116.37815450762359,
+    "cv_std": 13.912947232724854,
+    "folds": [
+      -102.65440142570517,
+      -111.02941672903354,
+      -135.450645368132
+    ],
+    "source": "representation"
+  }
+}

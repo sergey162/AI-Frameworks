@@ -1,0 +1,9 @@
+task,model,n_estimators,depth_mean,total_nodes,train_score
+classification,sklearn_baseline,100,31.89,657032,1.0
+regression,sklearn_baseline,100,17.64,39450,126.2392849001469
+classification,sklearn_improved,200,27.225,450550,0.9348301329394387
+regression,sklearn_improved,30,16.733333333333334,10852,84.23687647868931
+classification,custom_baseline,100,31.93,660600,1.0
+regression,custom_baseline,100,17.77,39508,126.47928160142963
+classification,custom_improved,200,28.83,613724,0.9664682298627141
+regression,custom_improved,30,18.233333333333334,13492,81.99512613656914

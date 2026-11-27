@@ -1,0 +1,22 @@
+{
+  "classification": {
+    "baseline": {
+      "different_class_fraction": 0.0,
+      "max_probability_difference": 4.440892098500626e-16
+    },
+    "improved": {
+      "different_class_fraction": 0.0,
+      "max_probability_difference": 3.552713678800501e-15
+    }
+  },
+  "regression": {
+    "baseline": {
+      "mean_absolute_prediction_difference": 1.3612934026896675e-13,
+      "max_absolute_prediction_difference": 2.0463630789890885e-12
+    },
+    "improved": {
+      "mean_absolute_prediction_difference": 2.342538587059235e-13,
+      "max_absolute_prediction_difference": 3.296918293926865e-12
+    }
+  }
+}
